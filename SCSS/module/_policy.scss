@@ -1,0 +1,66 @@
+@use "../base/mixin" as *;
+
+// 整備で心がけていること
+.policy-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px;
+
+  @include tab {
+    gap: 20px;
+  }
+
+  @include sp {
+    grid-template-columns: 1fr;
+  }
+}
+
+.policy-card {
+  overflow: hidden;
+  border-radius: var(--radius);
+  background-color: #fff;
+  box-shadow: var(--shadow);
+}
+
+.policy-img {
+  height: 220px;
+
+  @include sp {
+    height: 180px;
+  }
+}
+
+.policy-body {
+  padding: 28px;
+
+  @include sp {
+    padding: 20px;
+  }
+}
+
+.policy-num {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1;
+  color: var(--color-main);
+
+  @include sp {
+    font-size: 32px;
+  }
+}
+
+.policy-title {
+  margin: 12px 0 10px;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  @include sp {
+    font-size: 19px;
+  }
+}
+
+.policy-text {
+  line-height: 1.9;
+  color: var(--color-sub);
+}

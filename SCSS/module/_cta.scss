@@ -1,0 +1,56 @@
+@use "../base/mixin" as *;
+
+// ご予約の帯（スマホは下の固定メニューがあるので出さない）
+.cta {
+  padding-block: 80px;
+  background-color: var(--color-main);
+
+  @include sp {
+    display: none;
+  }
+}
+
+.cta-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+
+  @include tab {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.cta-en {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  color: #3d2e00;
+}
+
+.cta-title {
+  margin: 8px 0 10px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cta-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cta-tel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 26px;
+  font-weight: 800;
+
+  i {
+    font-size: 20px;
+  }
+}

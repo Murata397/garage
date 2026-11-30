@@ -1,0 +1,5 @@
+// 中身の横幅（PC：1120px／スマホ：左右20pxの余白）
+.l-container {
+  width: min(100% - 40px, var(--container));
+  margin-inline: auto;
+}

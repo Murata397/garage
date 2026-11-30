@@ -2,24 +2,35 @@
 
 // テーマカラー
 :root {
-  --color-bg: ;
-  --color-surface: ;
-  --color-surface-2: ;
-  --color-border: ;
-  --color-text: ;
-  --color-sub: ;
-  --color-muted:;
-  --color-main:;
+  --color-bg: #fff;            // ベース：白
+  --color-surface: #f7f6f2;     // 薄いグレーの背景
+  --color-surface-2: #fff7d6;   // 薄い黄色の背景（お客様の声）
+  --color-border: #e3e1da;      // 区切り線
+  --color-border-light: #eeece6;
+  --color-text: #2b2b2b;        // 文字：濃いグレー
+  --color-sub: #3a3a3a;         // 本文
+  --color-muted: #5a5a5a;       // 補足・日付
+  --color-main: #f5c400;        // アクセント：黄色（文字色には使わない）
+  --color-main-text: #7a5c00;   // 英字ラベル（黄色の代わりに文字で使う）
+  --color-tag-bg: #fff2b3;
+  --color-tag-text: #5c4500;
+  --color-dark: #2b2b2b;
+  --color-placeholder: #d9d6ce;
   --font-ja: "Noto Sans JP", sans-serif;
   --font-en: "Archivo", "Noto Sans JP", sans-serif;
   --container: 1120px;
-  --header-height: 67px;
+  --header-height: 88px;          // PCのヘッダー
+  --header-height-scrolled: 64px; // スクロール後・タブレット・スマホのヘッダー
+  --fixnav-height: 64px;          // スマホ下の固定メニュー
+  --radius: 16px;
+  --shadow: 0 2px 12px rgba(0, 0, 0, .06);
 }
 
 html {
   font-family: var(--font-ja);
   scroll-behavior: smooth;
-  scroll-padding-top: var(--header-height);
+  // ページ内リンクで飛んだとき、固定ヘッダーに隠れないようにする
+  scroll-padding-top: var(--header-height-scrolled);
 }
 
 body {
@@ -28,6 +39,27 @@ body {
   font-size: 16px;
   line-height: 1.8;
   -webkit-font-smoothing: antialiased;
+  // ヘッダーを固定しているので、その分だけ下げる
+  padding-top: var(--header-height);
+
+  @media screen and (max-width: 1279px) {
+    padding-top: var(--header-height-scrolled);
+  }
+}
+
+// 英字（Archivo）
+.en {
+  font-family: var(--font-en);
+}
+
+a {
+  transition: opacity .2s, color .2s, background-color .2s;
+}
+
+// キーボード操作のときだけ、濃いグレーの枠を出す
+:focus-visible {
+  outline: 3px solid var(--color-text);
+  outline-offset: 3px;
 }
 
 // 日本語の改行
@@ -70,5 +102,7 @@ img {
 @media screen and (max-width: 767px) {
   body {
     font-size: 16px;
+    // 下の固定メニューにフッターが隠れないようにする
+    padding-bottom: var(--fixnav-height);
   }
 }

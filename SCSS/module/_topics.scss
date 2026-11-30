@@ -1,0 +1,119 @@
+@use "../base/mixin" as *;
+
+// お知らせ・お客様の声（PCは横並び）
+.topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 64px;
+  align-items: start;
+
+  @include tab {
+    grid-template-columns: 1fr;
+  }
+}
+
+// お知らせ
+.news-item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  padding-block: 18px;
+  border-bottom: 1px solid var(--color-border);
+
+  @media (hover: hover) {
+    &:hover .news-title {
+      text-decoration: underline;
+    }
+  }
+
+  @include sp {
+    gap: 4px 12px;
+    padding-block: 14px;
+  }
+}
+
+.news-date {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.news-cat {
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: var(--color-tag-bg);
+  color: var(--color-tag-text);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.news-title {
+  flex: 1;
+  min-width: 12em;
+
+  @include sp {
+    flex-basis: 100%;
+  }
+}
+
+.news-more {
+  margin-top: 24px;
+  text-align: right;
+}
+
+// お客様の声
+.voice {
+  padding: 40px;
+  border-radius: 24px;
+  background-color: var(--color-surface-2);
+
+  @include sp {
+    // スマホは画面幅いっぱいの帯にする
+    margin-inline: -20px;
+    padding: 64px 20px;
+    border-radius: 0;
+  }
+}
+
+.voice-list {
+  display: grid;
+  gap: 16px;
+}
+
+.voice-card {
+  padding: 24px 28px;
+  border-radius: var(--radius);
+  background-color: #fff;
+  box-shadow: var(--shadow);
+
+  @include sp {
+    padding: 20px;
+    border-radius: 14px;
+  }
+}
+
+.voice-icon {
+  font-size: 28px;
+  color: var(--color-main);
+}
+
+.voice-text {
+  margin-top: 8px;
+  line-height: 1.9;
+  color: var(--color-sub);
+}
+
+.voice-meta {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+// スマホはお知らせとお客様の声の間を詰め、お客様の声をセクションの下端まで伸ばす
+@include sp {
+  .l-section:has(> .topics) {
+    padding-bottom: 0;
+  }
+}

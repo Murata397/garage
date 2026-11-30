@@ -1,0 +1,40 @@
+// ブレイクポイント
+// sp  ：スマホ（〜767px）
+// tab ：タブレット以下（〜1199px）。ヘッダーがハンバーガーメニューに切り替わる幅
+@mixin sp {
+  @media screen and (max-width: 767px) {
+    @content;
+  }
+}
+
+@mixin tab {
+  @media screen and (max-width: 1199px) {
+    @content;
+  }
+}
+
+@mixin pc {
+  @media screen and (min-width: 1200px) {
+    @content;
+  }
+}
+
+// ヘッダー専用：ナビが横に入りきらない幅（〜1279px）はハンバーガーメニューにする
+@mixin nav-sp {
+  @media screen and (max-width: 1279px) {
+    @content;
+  }
+}
+
+@mixin nav-pc {
+  @media screen and (min-width: 1280px) {
+    @content;
+  }
+}
+
+// ヘッダー専用：PCでも幅が狭いとき（1280〜1439px）は余白を詰める
+@mixin nav-narrow {
+  @media screen and (min-width: 1280px) and (max-width: 1439px) {
+    @content;
+  }
+}

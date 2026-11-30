@@ -7,7 +7,20 @@
 @use "layout/l-section";
 @use "layout/l-footer";
 
+// 共通パーツ
+@use "module/button";
+@use "module/section-title";
+@use "module/img-ph";
 
-@use "module/about";
+// トップページ
+@use "module/hero";
+@use "module/info";
+@use "module/policy";
+@use "module/service";
+@use "module/topics";
+@use "module/message";
+@use "module/access";
+@use "module/cta";
+@use "module/sp-fixnav";
 
 @use "state/state";

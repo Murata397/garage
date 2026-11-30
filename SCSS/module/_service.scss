@@ -1,0 +1,90 @@
+@use "../base/mixin" as *;
+
+// 料金と点検の内容
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px;
+
+  @include sp {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+.service-card {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background-color: #fff;
+  box-shadow: var(--shadow);
+
+  @media (hover: hover) {
+    &:hover .arrow-circle {
+      translate: 4px 0;
+    }
+  }
+
+  @include sp {
+    border-radius: 14px;
+    box-shadow: none;
+  }
+}
+
+// スマホは写真なしのコンパクトなボタンにする
+.service-img {
+  height: 260px;
+
+  @include sp {
+    display: none;
+  }
+}
+
+.service-body {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 28px 32px;
+
+  @include sp {
+    padding: 20px;
+
+    .arrow-circle {
+      width: 44px;
+      height: 44px;
+    }
+  }
+}
+
+.service-en {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  color: var(--color-main-text);
+
+  @include sp {
+    font-size: 12px;
+  }
+}
+
+.service-title {
+  margin: 4px 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  @include sp {
+    margin: 0;
+    font-size: 19px;
+  }
+}
+
+.service-text {
+  font-size: 16px;
+  color: var(--color-sub);
+
+  @include sp {
+    display: none;
+  }
+}

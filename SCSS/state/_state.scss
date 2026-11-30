@@ -1,0 +1,13 @@
+@use "../base/mixin" as *;
+
+// メニューを開いている間は、後ろの画面をスクロールさせない
+.is-menu-open {
+  overflow: hidden;
+}
+
+// PCだけで改行する
+.u-pc-only {
+  @include sp {
+    display: none;
+  }
+}

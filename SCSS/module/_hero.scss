@@ -1,0 +1,193 @@
+@use "../base/mixin" as *;
+
+// メイン画像（3枚をフェードで切り替え）
+.hero {
+  position: relative;
+  height: 640px;
+  overflow: hidden;
+  background-color: #3d434a;
+  color: #fff;
+
+  // 文字を読みやすくするための暗いグラデーション
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(20, 22, 25, .72) 0%, rgba(20, 22, 25, .2) 60%, rgba(20, 22, 25, 0) 100%);
+    pointer-events: none;
+  }
+
+  @include sp {
+    height: 560px;
+
+    &::after {
+      background: linear-gradient(180deg, rgba(20, 22, 25, .1) 0%, rgba(20, 22, 25, .75) 100%);
+    }
+  }
+}
+
+.hero-slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1.2s;
+
+  &.is-active {
+    opacity: 1;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+// 仮の画像（写真に差し替えたら消してOK）
+.hero-ph {
+  height: 100%;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 24px 48px;
+  background-color: #3d434a;
+  color: #c9cdd2;
+
+  @include sp {
+    align-items: flex-start;
+    padding: 16px;
+    font-size: 11px;
+  }
+}
+
+.hero-body {
+  position: relative;
+  z-index: 1;
+  padding-top: 120px;
+
+  @include sp {
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 24px;
+    width: auto;
+    padding-top: 0;
+  }
+}
+
+.hero-en {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: .2em;
+  color: var(--color-main);
+
+  @include sp {
+    font-size: 12px;
+  }
+}
+
+.hero-title {
+  margin: 16px 0 20px;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.35;
+
+  @include sp {
+    margin: 10px 0 12px;
+    font-size: 34px;
+  }
+}
+
+.hero-lead {
+  margin-bottom: 36px;
+  font-size: 18px;
+  line-height: 1.8;
+
+  @include sp {
+    margin-bottom: 24px;
+    font-size: 16px;
+  }
+}
+
+.hero-btns {
+  display: flex;
+  gap: 16px;
+
+  @include sp {
+    .btn {
+      width: 100%;
+    }
+  }
+}
+
+// スマホは下の固定メニューに予約ボタンがあるので隠す
+.hero-btn-reserve {
+  @include sp {
+    display: none;
+  }
+}
+
+// バーと一時停止ボタンをまとめる箱（ボタンの下に置いて、文字と重ならないようにする）
+.hero-controls {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 48px;
+
+  @include sp {
+    margin-top: 24px;
+  }
+}
+
+// 何枚目かを表すバー
+.hero-dots {
+  display: flex;
+  gap: 10px;
+}
+
+.hero-dot {
+  position: relative;
+  width: 36px;
+  height: 4px;
+  border-radius: 2px;
+  background-color: rgba(255, 255, 255, .5);
+
+  // 押しやすいように、見た目より当たり判定を大きくする
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -12px -2px;
+  }
+
+  &.is-active {
+    background-color: var(--color-main);
+  }
+}
+
+// 一時停止・再生ボタン
+.hero-pause {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border: 2px solid rgba(255, 255, 255, .7);
+  border-radius: 50%;
+  color: #fff;
+  font-size: 12px;
+  transition: background-color .2s, border-color .2s, color .2s;
+
+  // 見た目は32pxのまま、押せる範囲を44pxに広げる
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -8px;
+  }
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: #fff;
+      border-color: #fff;
+      color: var(--color-text);
+    }
+  }
+}

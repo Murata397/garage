@@ -1,0 +1,41 @@
+@use "../base/mixin" as *;
+
+// セクションの見出し（英字ラベル＋日本語）
+.section-title {
+  margin-bottom: 48px;
+
+  @include sp {
+    margin-bottom: 32px;
+  }
+}
+
+.section-title-en {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-en);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  color: var(--color-main-text);
+
+  // 見出しの線（黄色）
+  &::before {
+    content: "";
+    width: 28px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: var(--color-main);
+  }
+}
+
+.section-title-ja {
+  margin-top: 10px;
+  font-size: 34px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  @include sp {
+    font-size: 26px;
+  }
+}

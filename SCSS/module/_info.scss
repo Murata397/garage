@@ -1,0 +1,79 @@
+@use "../base/mixin" as *;
+
+// 営業時間・定休日・電話（メイン画像に重ねる）
+.info {
+  position: relative;
+  z-index: 2;
+  width: min(100% - 40px, var(--container));
+  margin: -48px auto 0;
+
+  @include sp {
+    width: 100%;
+    margin: 0;
+  }
+}
+
+.info-inner {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-radius: var(--radius);
+  background-color: #fff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, .1);
+
+  @include sp {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border-radius: 0;
+    background-color: var(--color-surface);
+    box-shadow: none;
+  }
+}
+
+.info-item {
+  padding: 28px 32px;
+
+  & + & {
+    border-left: 1px solid var(--color-border-light);
+  }
+
+  @include sp {
+    padding: 14px 20px;
+
+    & + & {
+      border-left-color: var(--color-border);
+    }
+  }
+}
+
+// スマホは下の固定メニューに電話ボタンがあるので隠す
+.info-item-tel {
+  @include sp {
+    display: none;
+  }
+}
+
+.info-label {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--color-muted);
+}
+
+.info-value {
+  margin-top: 4px;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  &.en {
+    font-size: 24px;
+    font-weight: 800;
+  }
+
+  @include sp {
+    margin-top: 0;
+    font-size: 16px;
+
+    &.en {
+      font-size: 17px;
+    }
+  }
+}

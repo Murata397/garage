@@ -1,0 +1,368 @@
+@use "../base/mixin" as *;
+
+// ヘッダー（上に固定。スクロールしたら 88px → 64px に縮める）
+.l-header {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 100;
+  background-color: rgba(255, 255, 255, .96);
+  border-bottom: 1px solid var(--color-border-light);
+  transition: box-shadow .3s;
+
+  &.is-scrolled {
+    border-bottom-color: transparent;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .08);
+  }
+}
+
+.l-header-inner {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: var(--header-height);
+  padding-inline: 48px;
+  transition: height .3s;
+
+  .is-scrolled & {
+    height: var(--header-height-scrolled);
+  }
+
+  @include nav-narrow {
+    gap: 16px;
+    padding-inline: 24px;
+  }
+
+  @include nav-sp {
+    height: var(--header-height-scrolled);
+    padding-inline: 16px;
+  }
+}
+
+// ロゴ
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-right: auto;
+}
+
+.logo-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--color-main);
+  color: #1f1f1f;
+  font-size: 22px;
+  transition: width .3s, height .3s, font-size .3s;
+
+  .is-scrolled & {
+    width: 36px;
+    height: 36px;
+    font-size: 17px;
+  }
+
+  @include nav-sp {
+    width: 36px;
+    height: 36px;
+    font-size: 17px;
+  }
+}
+
+.logo-text {
+  line-height: 1.3;
+}
+
+.logo-sub {
+  display: block;
+  font-size: 11px;
+  color: var(--color-muted);
+
+  // スクロール後とタブレット以下はキャッチコピーを隠す
+  .is-scrolled & {
+    display: none;
+  }
+
+  @include nav-sp {
+    display: none;
+  }
+}
+
+.logo-name {
+  display: block;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  transition: font-size .3s;
+
+  .is-scrolled & {
+    font-size: 18px;
+  }
+
+  @include nav-sp {
+    font-size: 18px;
+  }
+}
+
+// ナビ（PC：横並び）
+.gnav-list {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @include nav-narrow {
+    gap: 16px;
+  }
+}
+
+.gnav-link {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+
+  @include nav-narrow {
+    font-size: 14px;
+  }
+
+  &[aria-current="page"] .gnav-ja {
+    font-weight: 700;
+    border-bottom: 3px solid var(--color-main);
+  }
+
+  @media (hover: hover) {
+    &:hover .gnav-ja {
+      border-bottom: 3px solid var(--color-main);
+    }
+  }
+}
+
+.gnav-ja {
+  padding-bottom: 2px;
+}
+
+// メニューを開いたときだけ使う部分はPCでは隠す
+.gnav-en,
+.gnav-item-contact,
+.gnav-actions,
+.gnav-catch {
+  @include nav-pc {
+    display: none;
+  }
+}
+
+// 電話・予約ボタン（PCのみ）
+.header-contact {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+
+  @include nav-narrow {
+    gap: 16px;
+  }
+
+  @include nav-sp {
+    display: none;
+  }
+}
+
+.header-tel {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 20px;
+  font-weight: 800;
+  white-space: nowrap;
+
+  @include nav-narrow {
+    font-size: 18px;
+  }
+
+  i {
+    font-size: 17px;
+  }
+}
+
+.header-btn {
+  min-height: 48px;
+  white-space: nowrap;
+
+  .is-scrolled & {
+    min-height: 44px;
+    padding-inline: 22px;
+    font-size: 15px;
+  }
+}
+
+// ハンバーガーメニューのボタン（タブレット・スマホ）
+.menu-toggle {
+  display: none;
+
+  @include nav-sp {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background-color: var(--color-dark);
+  }
+}
+
+.menu-toggle-bar {
+  width: 20px;
+  height: 2px;
+  background-color: #fff;
+  transition: transform .3s, opacity .3s;
+}
+
+// 開いたときは「×」にする
+.menu-toggle[aria-expanded="true"] {
+  .menu-toggle-bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-toggle-bar:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-toggle-bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+}
+
+// 開閉メニュー（タブレット・スマホ）
+@include nav-sp {
+  .gnav {
+    position: fixed;
+    inset: var(--header-height-scrolled) 0 0;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    background-color: #fff;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity .3s, visibility .3s;
+
+    &.is-open {
+      visibility: visible;
+      opacity: 1;
+    }
+  }
+
+  .gnav-list {
+    display: block;
+    padding: 4px 24px 0;
+  }
+
+  .gnav-link {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 54px;
+    padding-block: 6px;
+    padding-right: 32px;
+    border-bottom: 1px solid var(--color-border);
+
+    // 右の矢印
+    &::after {
+      content: "\f061";
+      position: absolute;
+      right: 4px;
+      top: 50%;
+      translate: 0 -50%;
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      font-size: 16px;
+      color: var(--color-muted);
+    }
+
+    &[aria-current="page"] .gnav-ja {
+      border-bottom: 0;
+      border-left: 4px solid var(--color-main);
+      padding-left: 8px;
+      margin-left: -12px;
+    }
+
+    @media (hover: hover) {
+      &:hover .gnav-ja {
+        border-bottom: 0;
+      }
+    }
+  }
+
+  .gnav-en,
+  .gnav-ja {
+    display: block;
+  }
+
+  .gnav-en {
+    font-family: var(--font-en);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .14em;
+    color: var(--color-main-text);
+    line-height: 1.4;
+  }
+
+  .gnav-ja {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.5;
+    padding-bottom: 0;
+  }
+
+  .gnav-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px 24px 24px;
+
+    .btn {
+      width: 100%;
+    }
+  }
+
+  .gnav-hours {
+    margin-top: 4px;
+    text-align: center;
+    font-size: 13px;
+    color: var(--color-muted);
+  }
+
+  .gnav-catch {
+    margin-top: auto;
+    padding: 28px 24px 30px;
+    background-color: var(--color-dark);
+    color: #fff;
+  }
+
+  .gnav-catch-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: .04em;
+
+    &::before {
+      content: "";
+      flex-shrink: 0;
+      width: 28px;
+      height: 4px;
+      border-radius: 2px;
+      background-color: var(--color-main);
+    }
+  }
+
+  .gnav-catch-text {
+    margin: 6px 0 0 38px;
+    font-size: 12px;
+    color: #d6d6d6;
+  }
+}

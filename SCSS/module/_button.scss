@@ -1,0 +1,114 @@
+// ボタン（シニアにも押しやすいように高さ52px以上）
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 0 28px;
+  border-radius: 999px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  text-align: center;
+
+  i {
+    transition: translate .2s;
+  }
+
+  @media (hover: hover) {
+    &:hover i.fa-arrow-right {
+      translate: 4px 0;
+    }
+  }
+}
+
+// 大きいボタン（メイン画像・予約の帯）
+.btn-lg {
+  min-height: 58px;
+  padding-inline: 36px;
+  font-size: 17px;
+}
+
+// 黄色
+.btn-yellow {
+  background-color: var(--color-main);
+  color: #1f1f1f;
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: #ffd633;
+    }
+  }
+}
+
+// 濃いグレー
+.btn-dark {
+  background-color: var(--color-dark);
+  color: #fff;
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: #000;
+    }
+  }
+}
+
+// 白い枠線（写真の上）
+.btn-white {
+  border: 2px solid #fff;
+  color: #fff;
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: #fff;
+      color: var(--color-text);
+    }
+  }
+}
+
+// 濃いグレーの枠線
+.btn-outline {
+  border: 2px solid var(--color-dark);
+  background-color: #fff;
+  color: var(--color-text);
+
+  @media (hover: hover) {
+    &:hover {
+      background-color: var(--color-dark);
+      color: #fff;
+    }
+  }
+}
+
+// 文字＋矢印のリンク
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  border-bottom: 2px solid var(--color-main);
+
+  i {
+    transition: translate .2s;
+  }
+
+  @media (hover: hover) {
+    &:hover i {
+      translate: 4px 0;
+    }
+  }
+}
+
+// 黄色の丸に矢印
+.arrow-circle {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background-color: var(--color-main);
+  color: #1f1f1f;
+  transition: translate .2s;
+}

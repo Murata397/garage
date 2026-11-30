@@ -1,0 +1,15 @@
+@use "../base/mixin" as *;
+
+// セクションの上下の余白
+.l-section {
+  padding-block: 112px;
+
+  @include sp {
+    padding-block: 64px;
+  }
+}
+
+// 背景が薄いグレーのセクション
+.l-section-gray {
+  background-color: var(--color-surface);
+}
