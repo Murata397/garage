@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 検索エンジンのデータベース登録を回避 -->
+    <meta name="robots" content="noindex">
+    <title>料金表｜ゴッツモータース ～みんなに寄り添う整備工場～</title>
+    <meta name="description" content="ゴッツモータースの車検・12か月点検・オイル交換の料金表です。軽自動車・普通車・RV／SUV／1BOXの車種ごとに掲載しています。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <!--  header  -->
+    <header class="l-header">
+      <div class="l-header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></span>
+          <span class="logo-text">
+            <span class="logo-sub">みんなに寄り添う整備工場</span>
+            <span class="logo-name">ゴッツモータース</span>
+          </span>
+        </a>
+
+        <!-- nav（PC：横並び／タブレット・スマホ：開閉メニュー） -->
+        <nav class="gnav" id="global-nav" aria-label="メインメニュー">
+          <ul class="gnav-list">
+            <li><a class="gnav-link" href="index.html"><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
+            <li><a class="gnav-link" href="about.html"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
+            <li><a class="gnav-link" href="price.html" aria-current="page"><span class="gnav-en">PRICE</span><span class="gnav-ja">料金表</span></a></li>
+            <li><a class="gnav-link" href="inspection.html"><span class="gnav-en">INSPECTION</span><span class="gnav-ja">車検・点検</span></a></li>
+            <li><a class="gnav-link" href="news.html"><span class="gnav-en">NEWS</span><span class="gnav-ja">お知らせ</span></a></li>
+            <li><a class="gnav-link" href="faq.html"><span class="gnav-en">FAQ</span><span class="gnav-ja">よくある質問</span></a></li>
+            <li class="gnav-item-contact"><a class="gnav-link" href="contact.html"><span class="gnav-en">CONTACT</span><span class="gnav-ja">お問い合わせ・ご予約</span></a></li>
+          </ul>
+
+          <!-- メニューを開いたときだけ表示 -->
+          <div class="gnav-actions">
+            <a class="btn btn-yellow" href="contact.html">Webで予約する<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-dark" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i><span class="en">000-0000-0000</span></a>
+            <p class="gnav-hours">営業時間 9:00〜18:00／定休日 日曜・祝日</p>
+          </div>
+          <div class="gnav-catch">
+            <p class="gnav-catch-title">みんなに寄り添う整備工場</p>
+            <p class="gnav-catch-text">車検・点検・整備のことなら、地元のゴッツモータースへ</p>
+          </div>
+        </nav>
+
+        <!-- 電話・予約（PCのみ） -->
+        <div class="header-contact">
+          <a class="header-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+          <a class="btn btn-yellow header-btn" href="contact.html">ご予約・お問い合わせ</a>
+        </div>
+
+        <!-- ハンバーガーメニュー（タブレット・スマホ） -->
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!--  main  -->
+    <main>
+      <!--  ページタイトル  -->
+      <div class="page-head">
+        <div class="l-container">
+          <p class="page-head-en en">PRICE</p>
+          <h1 class="page-head-title">料金表</h1>
+        </div>
+      </div>
+
+      <!--  料金表  -->
+      <!-- WordPressでは料金を管理画面から更新（カスタム投稿タイプ＋ACF） -->
+      <div class="l-section">
+        <div class="l-container">
+          <!-- ページ内リンク（固定ヘッダーに隠れないよう base.scss の scroll-padding-top で調整済み） -->
+          <nav aria-label="料金表の目次">
+            <ul class="price-nav">
+              <li><a class="btn btn-outline" href="#shaken">車検</a></li>
+              <li><a class="btn btn-outline" href="#tenken">12か月点検</a></li>
+              <li><a class="btn btn-outline" href="#oil">オイル交換</a></li>
+            </ul>
+          </nav>
+
+          <!-- 車検 -->
+          <section class="price-block" id="shaken">
+            <h2 class="price-title">車検</h2>
+            <p class="price-scroll-hint">※表は横にスクロールできます</p>
+            <div class="price-table-wrap" tabindex="0" role="region" aria-label="車検の料金表">
+              <table class="price-table">
+                <thead>
+                  <tr>
+                    <th scope="col">項目</th>
+                    <th scope="col">軽自動車</th>
+                    <th scope="col">普通車</th>
+                    <th scope="col">RV・SUV・1BOX</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">法定費用（重量税・自賠責保険・印紙代）</th>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">車検基本料（点検・検査・代行）</th>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                  </tr>
+                  <tr class="price-total">
+                    <th scope="row">合計</th>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- 12か月点検 -->
+          <section class="price-block" id="tenken">
+            <h2 class="price-title">12か月点検</h2>
+            <p class="price-scroll-hint">※表は横にスクロールできます</p>
+            <div class="price-table-wrap" tabindex="0" role="region" aria-label="12か月点検の料金表">
+              <table class="price-table">
+                <thead>
+                  <tr>
+                    <th scope="col">項目</th>
+                    <th scope="col">軽自動車</th>
+                    <th scope="col">普通車</th>
+                    <th scope="col">RV・SUV・1BOX</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">点検料</th>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                  </tr>
+                  <tr class="price-total">
+                    <th scope="row">合計</th>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- オイル交換 -->
+          <section class="price-block" id="oil">
+            <h2 class="price-title">オイル交換</h2>
+            <p class="price-scroll-hint">※表は横にスクロールできます</p>
+            <div class="price-table-wrap" tabindex="0" role="region" aria-label="オイル交換の料金表">
+              <table class="price-table">
+                <thead>
+                  <tr>
+                    <th scope="col">項目</th>
+                    <th scope="col">軽自動車</th>
+                    <th scope="col">普通車</th>
+                    <th scope="col">RV・SUV・1BOX</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">オイル交換</th>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">オイルフィルター交換</th>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                    <td>[料金]</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <!-- 注意書き -->
+          <ul class="price-note">
+            <li>表示の料金はすべて税込です。</li>
+            <li>車検の法定費用は車の重さや年式で変わります。</li>
+            <li>部品の交換が必要な場合は、作業の前にお見積りをお伝えします。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!--  ご予約（帯）  -->
+      <section class="cta">
+        <div class="l-container cta-inner">
+          <div>
+            <p class="cta-en en">RESERVATION</p>
+            <h2 class="cta-title">車検・点検のご予約はこちら</h2>
+            <p class="cta-text">Webからは24時間受付。折り返しご連絡して予約が確定します。</p>
+          </div>
+          <div class="cta-btns">
+            <a class="btn btn-dark btn-lg" href="contact.html">Webで予約・お問い合わせ<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="cta-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--  footer  -->
+    <footer class="l-footer">
+      <a class="l-footer-pagetop" href="#top" aria-label="ページの先頭へ戻る"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+      <div class="l-container l-footer-inner">
+        <div class="l-footer-info">
+          <p class="l-footer-logo">
+            <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></span>ゴッツモータース
+          </p>
+          <address class="l-footer-address">〒000-0000 〇〇県〇〇市〇〇<br>TEL 000-0000-0000<br>営業時間 9:00〜18:00／定休日 日曜・祝日</address>
+        </div>
+        <nav class="l-footer-nav" aria-label="フッターメニュー">
+          <ul class="l-footer-nav-list">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="about.html">工場・スタッフ紹介</a></li>
+            <li><a href="price.html">料金表</a></li>
+            <li><a href="inspection.html">車検・点検</a></li>
+            <li><a href="news.html">お知らせ</a></li>
+            <li><a href="faq.html">よくある質問</a></li>
+            <li><a href="contact.html">お問い合わせ・ご予約</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="l-footer-note">※本サイトはポートフォリオ用の自主制作サイトです。工場は架空です。</p>
+      <p class="l-footer-copy en"><small>&copy; 2026 GOTTSU MOTORS</small></p>
+    </footer>
+
+    <!--  スマホ下の固定メニュー  -->
+    <div class="sp-fixnav">
+      <a class="sp-fixnav-tel" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>電話する</a>
+      <a class="sp-fixnav-reserve" href="contact.html">Webで予約する</a>
+    </div>
+  </body>
+</html>

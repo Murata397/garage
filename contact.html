@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 検索エンジンのデータベース登録を回避 -->
+    <meta name="robots" content="noindex">
+    <title>お問い合わせ・ご予約｜ゴッツモータース ～みんなに寄り添う整備工場～</title>
+    <meta name="description" content="車検・点検のご予約、整備のご相談はお電話またはフォームから。フォームは24時間受け付けています。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <!--  header  -->
+    <header class="l-header">
+      <div class="l-header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></span>
+          <span class="logo-text">
+            <span class="logo-sub">みんなに寄り添う整備工場</span>
+            <span class="logo-name">ゴッツモータース</span>
+          </span>
+        </a>
+
+        <!-- nav（PC：横並び／タブレット・スマホ：開閉メニュー） -->
+        <nav class="gnav" id="global-nav" aria-label="メインメニュー">
+          <ul class="gnav-list">
+            <li><a class="gnav-link" href="index.html"><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
+            <li><a class="gnav-link" href="about.html"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
+            <li><a class="gnav-link" href="price.html"><span class="gnav-en">PRICE</span><span class="gnav-ja">料金表</span></a></li>
+            <li><a class="gnav-link" href="inspection.html"><span class="gnav-en">INSPECTION</span><span class="gnav-ja">車検・点検</span></a></li>
+            <li><a class="gnav-link" href="news.html"><span class="gnav-en">NEWS</span><span class="gnav-ja">お知らせ</span></a></li>
+            <li><a class="gnav-link" href="faq.html"><span class="gnav-en">FAQ</span><span class="gnav-ja">よくある質問</span></a></li>
+            <li class="gnav-item-contact"><a class="gnav-link" href="contact.html" aria-current="page"><span class="gnav-en">CONTACT</span><span class="gnav-ja">お問い合わせ・ご予約</span></a></li>
+          </ul>
+
+          <!-- メニューを開いたときだけ表示 -->
+          <div class="gnav-actions">
+            <a class="btn btn-yellow" href="contact.html">Webで予約する<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-dark" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i><span class="en">000-0000-0000</span></a>
+            <p class="gnav-hours">営業時間 9:00〜18:00／定休日 日曜・祝日</p>
+          </div>
+          <div class="gnav-catch">
+            <p class="gnav-catch-title">みんなに寄り添う整備工場</p>
+            <p class="gnav-catch-text">車検・点検・整備のことなら、地元のゴッツモータースへ</p>
+          </div>
+        </nav>
+
+        <!-- 電話・予約（PCのみ） -->
+        <div class="header-contact">
+          <a class="header-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+          <a class="btn btn-yellow header-btn" href="contact.html">ご予約・お問い合わせ</a>
+        </div>
+
+        <!-- ハンバーガーメニュー（タブレット・スマホ） -->
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!--  main  -->
+    <main>
+      <!--  ページタイトル  -->
+      <div class="page-head">
+        <div class="l-container">
+          <p class="page-head-en en">CONTACT</p>
+          <h1 class="page-head-title">お問い合わせ・ご予約</h1>
+        </div>
+      </div>
+
+      <!--  お問い合わせ・ご予約  -->
+      <section class="l-section" aria-label="お問い合わせ・ご予約の方法">
+        <div class="l-container contact">
+          <p class="contact-lead">お電話またはフォームからご連絡ください。<br class="u-pc-only">フォームは24時間受付、工場から折り返しご連絡します。</p>
+
+          <!-- お電話 -->
+          <div class="contact-tel">
+            <p class="contact-tel-label">お電話でのご予約・お問い合わせ</p>
+            <a class="contact-tel-num en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+            <p class="contact-tel-hours">営業時間 9:00〜18:00／定休日 日曜・祝日</p>
+          </div>
+
+          <!-- フォーム -->
+          <!-- 送信の仕組み（完了メッセージ・自動返信メール）はWordPress化のときに作る（Contact Form 7 など） -->
+          <form class="form" action="#" method="post">
+            <div class="form-item">
+              <label class="form-label" for="contact-name">お名前<span class="form-badge">必須</span></label>
+              <input class="form-input" id="contact-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="contact-email">メールアドレス<span class="form-badge">必須</span></label>
+              <input class="form-input" id="contact-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="contact-tel">電話番号<span class="form-badge is-optional">任意</span></label>
+              <input class="form-input" id="contact-tel" name="tel" type="tel" autocomplete="tel">
+            </div>
+            <div class="form-item">
+              <label class="form-label" for="contact-car">車種<span class="form-badge">必須</span></label>
+              <input class="form-input" id="contact-car" name="car" type="text" placeholder="例：ホンダ N-BOX" required>
+            </div>
+
+            <!-- ご用件：ラジオボタンのまとまりは fieldset ＋ legend で囲む -->
+            <fieldset class="form-item">
+              <legend class="form-label">ご用件<span class="form-badge">必須</span></legend>
+              <div class="form-radios">
+                <label class="form-radio"><input type="radio" name="type" value="reserve" checked>ご予約</label>
+                <label class="form-radio"><input type="radio" name="type" value="inquiry">お問い合わせ</label>
+              </div>
+            </fieldset>
+
+            <!-- 「ご予約」を選んだときだけ表示（JSで hidden と disabled を切り替える） -->
+            <fieldset class="form-group" data-form-type="reserve">
+              <legend class="screen-reader-text">ご予約の内容</legend>
+              <div class="form-dates">
+                <div class="form-item">
+                  <label class="form-label" for="contact-date1">希望日（第1希望）<span class="form-badge">必須</span></label>
+                  <input class="form-input" id="contact-date1" name="date1" type="date" required>
+                </div>
+                <div class="form-item">
+                  <label class="form-label" for="contact-date2">希望日（第2希望）<span class="form-badge is-optional">任意</span></label>
+                  <input class="form-input" id="contact-date2" name="date2" type="date">
+                </div>
+              </div>
+              <div class="form-item">
+                <label class="form-label" for="contact-menu">整備内容<span class="form-badge">必須</span></label>
+                <div class="form-select">
+                  <select class="form-input" id="contact-menu" name="menu" required>
+                    <option value="">選択してください</option>
+                    <option>車検</option>
+                    <option>12か月点検</option>
+                    <option>オイル交換</option>
+                    <option>その他</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-item">
+                <label class="form-label" for="contact-reserve-note">予約内容（気になることなど）<span class="form-badge is-optional">任意</span></label>
+                <textarea class="form-input" id="contact-reserve-note" name="reserve_note" rows="5"></textarea>
+              </div>
+            </fieldset>
+
+            <!-- 「お問い合わせ」を選んだときだけ表示 -->
+            <fieldset class="form-group" data-form-type="inquiry" hidden disabled>
+              <legend class="screen-reader-text">お問い合わせの内容</legend>
+              <div class="form-item">
+                <label class="form-label" for="contact-message">お問い合わせ内容<span class="form-badge">必須</span></label>
+                <textarea class="form-input" id="contact-message" name="message" rows="6" required></textarea>
+              </div>
+            </fieldset>
+
+            <p class="form-submit"><button class="btn btn-yellow btn-lg" type="submit">送信する</button></p>
+          </form>
+        </div>
+      </section>
+
+      <!--  ご予約（帯）  -->
+      <section class="cta">
+        <div class="l-container cta-inner">
+          <div>
+            <p class="cta-en en">RESERVATION</p>
+            <h2 class="cta-title">車検・点検のご予約はこちら</h2>
+            <p class="cta-text">Webからは24時間受付。折り返しご連絡して予約が確定します。</p>
+          </div>
+          <div class="cta-btns">
+            <a class="btn btn-dark btn-lg" href="contact.html">Webで予約・お問い合わせ<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="cta-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--  footer  -->
+    <footer class="l-footer">
+      <a class="l-footer-pagetop" href="#top" aria-label="ページの先頭へ戻る"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+      <div class="l-container l-footer-inner">
+        <div class="l-footer-info">
+          <p class="l-footer-logo">
+            <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></span>ゴッツモータース
+          </p>
+          <address class="l-footer-address">〒000-0000 〇〇県〇〇市〇〇<br>TEL 000-0000-0000<br>営業時間 9:00〜18:00／定休日 日曜・祝日</address>
+        </div>
+        <nav class="l-footer-nav" aria-label="フッターメニュー">
+          <ul class="l-footer-nav-list">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="about.html">工場・スタッフ紹介</a></li>
+            <li><a href="price.html">料金表</a></li>
+            <li><a href="inspection.html">車検・点検</a></li>
+            <li><a href="news.html">お知らせ</a></li>
+            <li><a href="faq.html">よくある質問</a></li>
+            <li><a href="contact.html">お問い合わせ・ご予約</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="l-footer-note">※本サイトはポートフォリオ用の自主制作サイトです。工場は架空です。</p>
+      <p class="l-footer-copy en"><small>&copy; 2026 GOTTSU MOTORS</small></p>
+    </footer>
+
+    <!--  スマホ下の固定メニュー  -->
+    <div class="sp-fixnav">
+      <a class="sp-fixnav-tel" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>電話する</a>
+      <a class="sp-fixnav-reserve" href="contact.html">Webで予約する</a>
+    </div>
+  </body>
+</html>

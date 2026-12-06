@@ -1,0 +1,47 @@
+@use "../base/mixin" as *;
+
+// お知らせの詳細（日付・カテゴリはトップと同じ .news-date／.news-cat を使う）
+.news-detail {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.news-detail-head {
+  padding-bottom: 24px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.news-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+
+.news-detail-title {
+  margin-top: 12px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  @include sp {
+    font-size: 22px;
+  }
+}
+
+// 本文（WordPressでは管理画面で書いた内容がここに入る）
+.news-detail-body {
+  padding-block: 40px;
+  border-bottom: 1px solid var(--color-border);
+  line-height: 1.9;
+  color: var(--color-sub);
+
+  > * + * {
+    margin-top: 1.5em;
+  }
+}
+
+.news-detail-back {
+  margin-top: 48px;
+  text-align: center;
+}

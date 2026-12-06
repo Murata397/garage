@@ -1,0 +1,41 @@
+@use "../base/mixin" as *;
+
+// 下層ページの見出し（英字ラベル＋ページ名）
+.page-head {
+  padding-block: 72px;
+  background-color: var(--color-surface);
+  text-align: center;
+
+  @include sp {
+    padding-block: 48px;
+  }
+}
+
+.page-head-en {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  color: var(--color-main-text);
+}
+
+.page-head-title {
+  margin-top: 6px;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  // 見出しの下の線（黄色）
+  &::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 4px;
+    margin: 16px auto 0;
+    border-radius: 2px;
+    background-color: var(--color-main);
+  }
+
+  @include sp {
+    font-size: 28px;
+  }
+}

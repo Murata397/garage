@@ -1,0 +1,112 @@
+@use "../base/mixin" as *;
+
+// よくある質問（<details> と <summary> で開閉。JSは使わない）
+.faq-list {
+  max-width: 880px;
+  margin-inline: auto;
+  border-top: 1px solid var(--color-border);
+}
+
+.faq-item {
+  border-bottom: 1px solid var(--color-border);
+}
+
+// 質問（クリックで開閉）
+.faq-q {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 22px 48px 22px 0;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.6;
+  cursor: pointer;
+  // ブラウザが付ける▶の印を消す
+  list-style: none;
+
+  &::-webkit-details-marker {
+    display: none;
+  }
+
+  // 右端の＋（開いたら−）。横線と縦線の2本で描く
+  &::before,
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    width: 16px;
+    height: 2px;
+    background-color: var(--color-text);
+    transition: rotate .2s;
+  }
+
+  &::after {
+    rotate: 90deg;
+  }
+
+  .faq-item[open] &::after {
+    rotate: 0deg;
+  }
+
+  @media (hover: hover) {
+    &:hover .faq-q-text {
+      text-decoration: underline;
+    }
+  }
+
+  @include sp {
+    gap: 12px;
+    padding-block: 18px;
+    font-size: 16px;
+  }
+}
+
+// 回答
+.faq-a {
+  display: flex;
+  gap: 16px;
+  padding: 0 48px 24px 0;
+  line-height: 1.9;
+  color: var(--color-sub);
+
+  p {
+    padding-top: 4px;
+  }
+
+  @include sp {
+    gap: 12px;
+    padding-right: 0;
+  }
+}
+
+// 「Q」「A」の丸
+.faq-mark {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  font-family: var(--font-en);
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1;
+
+  .faq-q & {
+    background-color: var(--color-main);
+    color: #1f1f1f;
+  }
+
+  .faq-a & {
+    background-color: var(--color-dark);
+    color: #fff;
+  }
+
+  @include sp {
+    width: 32px;
+    height: 32px;
+    font-size: 14px;
+  }
+}

@@ -1,0 +1,68 @@
+@use "../base/mixin" as *;
+
+// 工場について（写真と文章を左右交互に並べる）
+.factory-list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+
+  @include sp {
+    gap: 48px;
+  }
+}
+
+.factory-item {
+  display: flex;
+  align-items: center;
+  gap: 56px;
+
+  // 2つ目、4つ目…は写真を右に
+  &:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  @include tab {
+    &,
+    &:nth-child(even) {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 24px;
+    }
+  }
+}
+
+.factory-img {
+  flex-shrink: 0;
+  width: 520px;
+  height: 320px;
+  border-radius: var(--radius);
+
+  @include tab {
+    width: 100%;
+    height: 300px;
+  }
+
+  @include sp {
+    height: 220px;
+  }
+}
+
+.factory-body {
+  flex: 1;
+}
+
+.factory-title {
+  margin-bottom: 12px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  @include sp {
+    font-size: 21px;
+  }
+}
+
+.factory-text {
+  line-height: 1.9;
+  color: var(--color-sub);
+}

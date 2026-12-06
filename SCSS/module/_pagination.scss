@@ -1,0 +1,54 @@
+@use "../base/mixin" as *;
+
+// ページ送り
+// WordPress の the_posts_pagination() が出すHTMLと同じクラス名にしてある
+// （.pagination > .nav-links > .page-numbers）
+.pagination {
+  margin-top: 48px;
+
+  @include sp {
+    margin-top: 32px;
+  }
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.page-numbers {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 48px; // 押しやすいように48px以上
+  height: 48px;
+  padding-inline: 16px;
+  border: 2px solid var(--color-dark);
+  border-radius: 8px;
+  background-color: #fff;
+  font-weight: 700;
+
+  @media (hover: hover) {
+    &:is(a):hover {
+      background-color: var(--color-dark);
+      color: #fff;
+    }
+  }
+
+  // 今いるページ（黄色）
+  &.current {
+    border-color: var(--color-main);
+    background-color: var(--color-main);
+    color: #1f1f1f;
+  }
+
+  // 「…」（ページが多いときに WordPress が出す）
+  &.dots {
+    min-width: auto;
+    padding-inline: 4px;
+    border: 0;
+    background: none;
+  }
+}

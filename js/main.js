@@ -110,3 +110,26 @@ if (slides.length > 1) {
   updatePauseBtn();
   updateTimer();
 }
+
+// ==============================
+// お問い合わせフォーム：ご用件で入力欄を出し分ける
+// ==============================
+const typeRadios = document.querySelectorAll('input[name="type"]');
+const formGroups = document.querySelectorAll('[data-form-type]');
+
+if (typeRadios.length && formGroups.length) {
+  const switchGroup = () => {
+    const checked = document.querySelector('input[name="type"]:checked');
+    formGroups.forEach((group) => {
+      const isActive = group.dataset.formType === checked.value;
+      // 見た目を隠す
+      group.hidden = !isActive;
+      // 隠した方の「必須」チェックを外し、送信もしないようにする
+      // （fieldset に disabled を付けると、中の入力欄がまとめて無効になる）
+      group.disabled = !isActive;
+    });
+  };
+
+  typeRadios.forEach((radio) => radio.addEventListener('change', switchGroup));
+  switchGroup();
+}

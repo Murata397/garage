@@ -1,0 +1,21 @@
+@use "../base/mixin" as *;
+
+// お知らせ一覧（1行の見た目はトップと同じ .news-item を使う）
+.news-archive {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+// 一覧の最初の行にも上の線を引く（トップは見出しの下なので線なし）
+.news-archive-list {
+  border-top: 1px solid var(--color-border);
+}
+
+// 一覧の行はトップより少しゆったりさせる
+.news-archive .news-item {
+  padding-block: 22px;
+
+  @include sp {
+    padding-block: 16px;
+  }
+}

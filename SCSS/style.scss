@@ -23,4 +23,29 @@
 @use "module/cta";
 @use "module/sp-fixnav";
 
+// 下層ページ共通
+@use "module/page-head";
+@use "module/pagination";
+
+// 工場・スタッフ紹介
+@use "module/factory";
+@use "module/staff";
+@use "module/company";
+
+// 料金表
+@use "module/price";
+
+// 車検・点検
+@use "module/flow";
+
+// よくある質問
+@use "module/faq";
+
+// お知らせ一覧・詳細
+@use "module/news-archive";
+@use "module/news-detail";
+
+// お問い合わせ・ご予約
+@use "module/contact";
+
 @use "state/state";

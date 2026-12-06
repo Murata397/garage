@@ -1,0 +1,87 @@
+@use "../base/mixin" as *;
+
+// 車検・点検の流れ（写真と文章を左右交互に並べる）
+.flow-list {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.flow-item {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+
+  // 2つ目、4つ目…は写真を右に
+  &:nth-child(even) {
+    flex-direction: row-reverse;
+  }
+
+  @include tab {
+    &,
+    &:nth-child(even) {
+      flex-direction: column;
+      align-items: stretch;
+      gap: 20px;
+    }
+  }
+}
+
+.flow-img {
+  flex-shrink: 0;
+  width: 460px;
+  height: 280px;
+  border-radius: var(--radius);
+
+  @include tab {
+    width: 100%;
+    height: 300px;
+  }
+
+  @include sp {
+    height: 220px;
+  }
+}
+
+.flow-body {
+  flex: 1;
+}
+
+.flow-step {
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: .1em;
+  color: var(--color-main-text);
+}
+
+.flow-title {
+  margin: 4px 0 12px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.5;
+
+  @include sp {
+    font-size: 21px;
+  }
+}
+
+.flow-text {
+  line-height: 1.9;
+  color: var(--color-sub);
+}
+
+// 最後の「車検完了」
+.flow-goal {
+  margin-top: 40px;
+  padding: 24px;
+  border-radius: var(--radius);
+  background-color: var(--color-main);
+  color: #1f1f1f;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+
+  @include sp {
+    font-size: 21px;
+  }
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- 検索エンジンのデータベース登録を回避 -->
+    <meta name="robots" content="noindex">
+    <title>よくある質問｜ゴッツモータース ～みんなに寄り添う整備工場～</title>
+    <meta name="description" content="車検にかかる時間、代車、お支払い方法など、ゴッツモータースによく寄せられるご質問にお答えします。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+  </head>
+
+  <body>
+    <!--  header  -->
+    <header class="l-header">
+      <div class="l-header-inner">
+        <a class="logo" href="index.html">
+          <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></span>
+          <span class="logo-text">
+            <span class="logo-sub">みんなに寄り添う整備工場</span>
+            <span class="logo-name">ゴッツモータース</span>
+          </span>
+        </a>
+
+        <!-- nav（PC：横並び／タブレット・スマホ：開閉メニュー） -->
+        <nav class="gnav" id="global-nav" aria-label="メインメニュー">
+          <ul class="gnav-list">
+            <li><a class="gnav-link" href="index.html"><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
+            <li><a class="gnav-link" href="about.html"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
+            <li><a class="gnav-link" href="price.html"><span class="gnav-en">PRICE</span><span class="gnav-ja">料金表</span></a></li>
+            <li><a class="gnav-link" href="inspection.html"><span class="gnav-en">INSPECTION</span><span class="gnav-ja">車検・点検</span></a></li>
+            <li><a class="gnav-link" href="news.html"><span class="gnav-en">NEWS</span><span class="gnav-ja">お知らせ</span></a></li>
+            <li><a class="gnav-link" href="faq.html" aria-current="page"><span class="gnav-en">FAQ</span><span class="gnav-ja">よくある質問</span></a></li>
+            <li class="gnav-item-contact"><a class="gnav-link" href="contact.html"><span class="gnav-en">CONTACT</span><span class="gnav-ja">お問い合わせ・ご予約</span></a></li>
+          </ul>
+
+          <!-- メニューを開いたときだけ表示 -->
+          <div class="gnav-actions">
+            <a class="btn btn-yellow" href="contact.html">Webで予約する<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-dark" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i><span class="en">000-0000-0000</span></a>
+            <p class="gnav-hours">営業時間 9:00〜18:00／定休日 日曜・祝日</p>
+          </div>
+          <div class="gnav-catch">
+            <p class="gnav-catch-title">みんなに寄り添う整備工場</p>
+            <p class="gnav-catch-text">車検・点検・整備のことなら、地元のゴッツモータースへ</p>
+          </div>
+        </nav>
+
+        <!-- 電話・予約（PCのみ） -->
+        <div class="header-contact">
+          <a class="header-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+          <a class="btn btn-yellow header-btn" href="contact.html">ご予約・お問い合わせ</a>
+        </div>
+
+        <!-- ハンバーガーメニュー（タブレット・スマホ） -->
+        <button class="menu-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </button>
+      </div>
+    </header>
+
+    <!--  main  -->
+    <main>
+      <!--  ページタイトル  -->
+      <div class="page-head">
+        <div class="l-container">
+          <p class="page-head-en en">FAQ</p>
+          <h1 class="page-head-title">よくある質問</h1>
+        </div>
+      </div>
+
+      <!--  よくある質問  -->
+      <!-- 質問をクリックすると回答が開く（<details> の機能なのでJSは不要）。質問文は例 -->
+      <section class="l-section" aria-label="よくある質問の一覧">
+        <div class="l-container">
+          <div class="faq-list">
+            <!-- 最初の1つだけ open で開いておく -->
+            <details class="faq-item" open>
+              <summary class="faq-q"><span class="faq-mark">Q</span><span class="faq-q-text">車検にはどれくらい時間がかかりますか？</span></summary>
+              <div class="faq-a"><span class="faq-mark">A</span><p>年式・車種・走行距離等によって異なりますが、最短1日で返車可能です。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-q"><span class="faq-mark">Q</span><span class="faq-q-text">車検の間、代車は借りられますか？</span></summary>
+              <div class="faq-a"><span class="faq-mark">A</span><p>はい、車検の間は無料代車を借りることができます。ただし、車種の選択はできません。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-q"><span class="faq-mark">Q</span><span class="faq-q-text">予約なしで来店しても大丈夫ですか？</span></summary>
+              <div class="faq-a"><span class="faq-mark">A</span><p>はい、予約なしで来店していただけます。ただし、混雑時にはお待ちいただく場合があります。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-q"><span class="faq-mark">Q</span><span class="faq-q-text">支払い方法は何がありますか？</span></summary>
+              <div class="faq-a"><span class="faq-mark">A</span><p>お支払いは、現金、クレジットカードの2種類から選択いただけます。</p></div>
+            </details>
+            <details class="faq-item">
+              <summary class="faq-q"><span class="faq-mark">Q</span><span class="faq-q-text">他のお店で買った車でも見てもらえますか？</span></summary>
+              <div class="faq-a"><span class="faq-mark">A</span><p>はい、他のお店で買った車でも診断や整備が可能です。ただし、別途追加料金（診断料￥6,000）が発生いたします。</p></div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!--  ご予約（帯）  -->
+      <section class="cta">
+        <div class="l-container cta-inner">
+          <div>
+            <p class="cta-en en">RESERVATION</p>
+            <h2 class="cta-title">車検・点検のご予約はこちら</h2>
+            <p class="cta-text">Webからは24時間受付。折り返しご連絡して予約が確定します。</p>
+          </div>
+          <div class="cta-btns">
+            <a class="btn btn-dark btn-lg" href="contact.html">Webで予約・お問い合わせ<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="cta-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!--  footer  -->
+    <footer class="l-footer">
+      <a class="l-footer-pagetop" href="#top" aria-label="ページの先頭へ戻る"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+      <div class="l-container l-footer-inner">
+        <div class="l-footer-info">
+          <p class="l-footer-logo">
+            <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></span>ゴッツモータース
+          </p>
+          <address class="l-footer-address">〒000-0000 〇〇県〇〇市〇〇<br>TEL 000-0000-0000<br>営業時間 9:00〜18:00／定休日 日曜・祝日</address>
+        </div>
+        <nav class="l-footer-nav" aria-label="フッターメニュー">
+          <ul class="l-footer-nav-list">
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="about.html">工場・スタッフ紹介</a></li>
+            <li><a href="price.html">料金表</a></li>
+            <li><a href="inspection.html">車検・点検</a></li>
+            <li><a href="news.html">お知らせ</a></li>
+            <li><a href="faq.html">よくある質問</a></li>
+            <li><a href="contact.html">お問い合わせ・ご予約</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="l-footer-note">※本サイトはポートフォリオ用の自主制作サイトです。工場は架空です。</p>
+      <p class="l-footer-copy en"><small>&copy; 2026 GOTTSU MOTORS</small></p>
+    </footer>
+
+    <!--  スマホ下の固定メニュー  -->
+    <div class="sp-fixnav">
+      <a class="sp-fixnav-tel" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>電話する</a>
+      <a class="sp-fixnav-reserve" href="contact.html">Webで予約する</a>
+    </div>
+  </body>
+</html>

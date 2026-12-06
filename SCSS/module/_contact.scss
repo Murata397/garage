@@ -1,0 +1,222 @@
+@use "../base/mixin" as *;
+
+// お問い合わせ・ご予約
+.contact {
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.contact-lead {
+  line-height: 1.9;
+  text-align: center;
+
+  @include sp {
+    text-align: left;
+  }
+}
+
+// お電話の案内
+.contact-tel {
+  margin: 32px 0 56px;
+  padding: 28px 24px;
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  text-align: center;
+
+  @include sp {
+    margin-bottom: 40px;
+    padding: 24px 16px;
+  }
+}
+
+.contact-tel-label {
+  font-weight: 700;
+}
+
+.contact-tel-num {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-block: 4px;
+  font-size: 32px;
+  font-weight: 800;
+
+  i {
+    font-size: 24px;
+  }
+
+  @include sp {
+    font-size: 28px;
+  }
+}
+
+.contact-tel-hours {
+  font-size: 14px;
+  color: var(--color-muted);
+}
+
+// ==============================
+// フォーム
+// ==============================
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.form-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-weight: 700;
+}
+
+// 「必須」「任意」
+.form-badge {
+  padding: 1px 8px;
+  border-radius: 4px;
+  background-color: #b3261e;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.6;
+
+  &.is-optional {
+    background-color: var(--color-muted);
+  }
+}
+
+// 入力欄（リセットCSSで枠が消えているので、ここで描く）
+.form-input {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 16px;
+  border: 1px solid #8a8a8a;
+  border-radius: 8px;
+  background-color: #fff;
+
+  &::placeholder {
+    color: #767676;
+  }
+
+  &:focus-visible {
+    border-color: var(--color-text);
+  }
+}
+
+textarea.form-input {
+  min-height: 160px;
+  resize: vertical;
+}
+
+// セレクトボックス（▼の印を ::after で描く）
+.form-select {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    right: 18px;
+    width: 8px;
+    height: 8px;
+    border-right: 2px solid var(--color-text);
+    border-bottom: 2px solid var(--color-text);
+    translate: 0 -70%;
+    rotate: 45deg;
+    pointer-events: none; // 印の上を押してもセレクトが開くように
+  }
+
+  .form-input {
+    padding-right: 48px;
+    cursor: pointer;
+  }
+}
+
+// ご用件（ラジオボタン）
+.form-radios {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.form-radio {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 20px;
+  border: 1px solid #8a8a8a;
+  border-radius: 8px;
+  background-color: #fff;
+  cursor: pointer;
+
+  // 選ばれている方を目立たせる
+  &:has(:checked) {
+    border-color: var(--color-text);
+    background-color: var(--color-surface-2);
+    font-weight: 700;
+  }
+
+  // ラジオの丸（リセットCSSで見えなくなっているので描き直す）
+  input {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--color-text);
+    border-radius: 50%;
+    background-color: #fff;
+    cursor: pointer;
+
+    &:checked {
+      // 内側の白い輪＋黒い点
+      background-color: var(--color-text);
+      box-shadow: inset 0 0 0 4px #fff;
+    }
+  }
+}
+
+// ご用件によって出し分ける部分
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-left: 20px;
+  border-left: 4px solid var(--color-main);
+
+  // display: flex を書くと hidden 属性が効かなくなるので、書き直す
+  &[hidden] {
+    display: none;
+  }
+
+  @include sp {
+    padding-left: 16px;
+  }
+}
+
+// 希望日（2つ横並び）
+.form-dates {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+
+  @include sp {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+.form-submit {
+  margin-top: 12px;
+  text-align: center;
+
+  .btn {
+    min-width: 280px;
+
+    @include sp {
+      width: 100%;
+      min-width: 0;
+    }
+  }
+}

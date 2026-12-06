@@ -1,0 +1,154 @@
+@use "../base/mixin" as *;
+
+// 料金表の目次（ページ内リンク）
+.price-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 64px;
+
+  // スマホは3つを1行に収める
+  @include sp {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 40px;
+
+    .btn {
+      width: 100%;
+      min-height: 48px;
+      padding-inline: 8px;
+      font-size: 14px;
+    }
+  }
+}
+
+// 車検・12か月点検・オイル交換のかたまり
+.price-block + .price-block {
+  margin-top: 64px;
+
+  @include sp {
+    margin-top: 48px;
+  }
+}
+
+.price-title {
+  margin-bottom: 20px;
+  padding-left: 14px;
+  border-left: 5px solid var(--color-main);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  @include sp {
+    font-size: 21px;
+  }
+}
+
+// 「横にスクロールできます」の案内（表がはみ出すスマホだけ出す）
+.price-scroll-hint {
+  display: none;
+
+  @include sp {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: var(--color-muted);
+  }
+}
+
+// スマホで表が入りきらないときは、この枠の中だけ横にスクロールする
+.price-table-wrap {
+  overflow-x: auto;
+}
+
+.price-table {
+  width: 100%;
+  min-width: 640px;
+  border-collapse: collapse;
+  // 列の幅を中身の文字数で決めず、指定どおりにする（車種の3列を同じ幅にそろえる）
+  table-layout: fixed;
+
+  th,
+  td {
+    padding: 16px 20px;
+    border: 1px solid var(--color-border);
+    // リセットCSSが上寄せにしているので、上下の真ん中にそろえる
+    vertical-align: middle;
+  }
+
+  // 上の見出し（車種）
+  thead th {
+    background-color: var(--color-dark);
+    color: #fff;
+    font-weight: 700;
+    text-align: center;
+
+    // 「項目」の列。残りの幅を車種の3列で同じに分ける
+    &:first-child {
+      width: 34%;
+      text-align: left;
+    }
+  }
+
+  // 左の見出し（項目）
+  tbody th {
+    background-color: var(--color-surface);
+    font-weight: 500;
+    text-align: left;
+  }
+
+  // 料金は右揃え、数字の幅をそろえて桁を読みやすくする
+  td {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @include sp {
+    // 列の幅を固定にしているので、「RV・SUV・1BOX」が1行に収まる幅にしておく
+    min-width: 720px;
+
+    th,
+    td {
+      padding: 12px 14px;
+    }
+  }
+}
+
+// 合計の行
+.price-total {
+  th,
+  td {
+    font-weight: 700;
+  }
+
+  td {
+    background-color: var(--color-tag-bg);
+  }
+}
+
+// 注意書き
+.price-note {
+  margin-top: 56px;
+  padding: 24px 28px;
+  border-radius: var(--radius);
+  background-color: var(--color-surface);
+  line-height: 1.9;
+  color: var(--color-sub);
+
+  // 「・」を行頭に付けて、2行目以降は文字の頭にそろえる
+  li {
+    padding-left: 1em;
+    text-indent: -1em;
+
+    &::before {
+      content: "・";
+    }
+  }
+
+  @include sp {
+    margin-top: 40px;
+    padding: 20px;
+  }
+}
