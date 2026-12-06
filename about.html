@@ -31,8 +31,8 @@
         <!-- nav（PC：横並び／タブレット・スマホ：開閉メニュー） -->
         <nav class="gnav" id="global-nav" aria-label="メインメニュー">
           <ul class="gnav-list">
-            <li><a class="gnav-link" href="index.html" aria-current="page"><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
-            <li><a class="gnav-link" href="about.html"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
+            <li><a class="gnav-link" href="index.html"><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
+            <li><a class="gnav-link" href="about.html" aria-current="page"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
             <li><a class="gnav-link" href="price.html"><span class="gnav-en">PRICE</span><span class="gnav-ja">料金表</span></a></li>
             <li><a class="gnav-link" href="inspection.html"><span class="gnav-en">INSPECTION</span><span class="gnav-ja">車検・点検</span></a></li>
             <li><a class="gnav-link" href="news.html"><span class="gnav-en">NEWS</span><span class="gnav-ja">お知らせ</span></a></li>
@@ -69,40 +69,58 @@
 
     <!--  main  -->
     <main>
-      <article>
-        <!-- ページタイトル -->
-        <h1 class="page-title"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></h1>
-        <!-- 工場紹介-->
-        <section class="l-container">
-          <h2 class="section-title">工場について</h2>
-          <div class="section-container">
-            <img class="section-img" src="image.jpg" alt="ピットの写真"> 
-            <div>
-              <h3 class="section-subtitle">ピット（整備工場）</h3>
-              <p class="section-text">ゴッツモータースのピットは、最新の設備を備えた整備工場です。お客様の大切なお車を丁寧に整備し、安全で快適なドライブをサポートします。</p>
+      <!--  ページタイトル  -->
+      <div class="page-head">
+        <div class="l-container">
+          <p class="page-head-en en">ABOUT</p>
+          <h1 class="page-head-title">工場・スタッフ紹介</h1>
+        </div>
+      </div>
+
+      <!--  工場について  -->
+      <section class="l-section">
+        <div class="l-container">
+          <div class="section-title">
+            <p class="section-title-en">FACTORY</p>
+            <h2 class="section-title-ja">工場について</h2>
+          </div>
+          <div class="factory-list">
+            <div class="factory-item">
+              <div class="img-ph factory-img">写真：ピット</div>
+              <div class="factory-body">
+                <h3 class="factory-title">ピット（整備工場）</h3>
+                <p class="factory-text">ゴッツモータースのピットは、最新の設備を備えた整備工場です。お客様の大切なお車を丁寧に整備し、安全で快適なドライブをサポートします。</p>
+              </div>
+            </div>
+            <div class="factory-item">
+              <div class="img-ph factory-img">写真：検査場</div>
+              <div class="factory-body">
+                <h3 class="factory-title">検査場</h3>
+                <p class="factory-text">ゴッツモータースの検査場は、最新の検査設備を備えた専門の場所です。お客様のお車を丁寧に検査し、安全で快適なドライブをサポートします。</p>
+              </div>
+            </div>
+            <div class="factory-item">
+              <div class="img-ph factory-img">写真：設備・待合スペース</div>
+              <div class="factory-body">
+                <h3 class="factory-title">設備・待合スペース</h3>
+                <p class="factory-text">ゴッツモータースの待合室は、快適で清潔な空間です。お客様が整備中にリラックスしてお待ちいただけるよう、快適な環境を提供しています。</p>
+              </div>
             </div>
           </div>
-          <div class="section-container">
-            <img class="section-img" src="image.jpg" alt="検査場の写真"> 
-            <div>
-              <h3 class="section-subtitle">検査場</h3>
-              <p class="section-text">ゴッツモータースの検査場は、最新の検査設備を備えた専門の場所です。お客様のお車を丁寧に検査し、安全で快適なドライブをサポートします。</p>
-            </div>
+        </div>
+      </section>
+
+      <!--  スタッフ紹介  -->
+      <section class="l-section l-section-gray">
+        <div class="l-container">
+          <div class="section-title">
+            <p class="section-title-en">STAFF</p>
+            <h2 class="section-title-ja">スタッフ紹介</h2>
           </div>
-          <div class="section-container">
-            <img class="section-img" src="image.jpg" alt="設備・待合スペースの写真"> 
-            <div>
-              <h3 class="section-subtitle">設備・待合スペース</h3>
-              <p class="section-text">ゴッツモータースの待合室は、快適で清潔な空間です。お客様が整備中にリラックスしてお待ちいただけるよう、快適な環境を提供しています。</p>
-            </div>
-          </div>
-        </section>
-        <!-- スタッフ紹介 -->
-        <article class="l-container">
-          <section class="staff-intro">
-            <h2 class="section-title">スタッフ紹介</h2>
-            <div class="section-container">
-              <img class="section-img" src="image.jpg" alt="伍津　太郎"> 
+          <!-- スタッフの人数分 .staff-item をコピーする -->
+          <div class="staff-list">
+            <article class="staff-item">
+              <div class="img-ph staff-img">写真：伍津 太郎</div>
               <div class="staff-body">
                 <h3 class="staff-name">伍津　太郎</h3>
                 <p class="staff-role">工場長／二級自動車整備士／自動車検査員</p>
@@ -113,10 +131,60 @@
                   <dt>ひとこと</dt><dd>お客様に笑顔と安心をお届けできるよう、常に丁寧に取り組んでいます。不安なことや気になることがあれば、お気軽にご相談ください。</dd>
                 </dl>
               </div>
-            </div>
-          </section>
-        </article>
-      </article>
+            </article>
+            <article class="staff-item">
+              <div class="img-ph staff-img">写真：後通　一郎</div>
+              <div class="staff-body">
+                <h3 class="staff-name">後通　一郎</h3>
+                <p class="staff-role">二級自動車整備士</p>
+                <dl class="staff-data">
+                  <dt>心がけていること</dt><dd>お客様によりそう整備士</dd>
+                  <dt>得意な作業</dt><dd>ブレーキのオーバーホール</dd>
+                  <dt>趣味</dt><dd>釣り</dd>
+                  <dt>ひとこと</dt><dd>お客様に満足いただけるよう頑張ります。</dd>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 会社概要 -->
+      <section class="l-section">
+        <div class="l-container">
+          <div class="section-title">
+            <p class="section-title-en">COMPANY</p>
+            <h2 class="section-title-ja">会社概要</h2>
+          </div>
+          <table class="company-table">
+            <tr>
+              <th scope="row">会社名</th>
+              <td>ゴッツモータース</td>
+            </tr>
+            <tr>
+              <th scope="row">代表者</th>
+              <td>村田　陸</td>
+            </tr>
+            <tr>
+              <th scope="row">所在地</th>
+              <td>〒000-0000 〇〇県〇〇市〇〇</td>
+            </tr>
+            <tr>
+              <th scope="row">電話番号</th>
+              <td><a href="tel:000-0000-0000">000-0000-0000</a></td>
+            </tr>
+            <tr>
+              <th scope="row">営業時間／定休日</th>
+              <td>9:00〜18:00／日曜・祝日</td>
+            </tr>
+            <tr>
+              <th scope="row">事業内容</th>
+              <td>自動車整備・車検・点検・修理</td>
+            </tr>
+          </table>
+        </div>
+      </section>
+
     </main>
 
     <!--  footer  -->
