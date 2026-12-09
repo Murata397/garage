@@ -1,9 +1,91 @@
 @use "../base/mixin" as *;
 
 // よくある質問（<details> と <summary> で開閉。JSは使わない）
-.faq-list {
+
+// カテゴリへのページ内リンク
+.faq-nav {
   max-width: 880px;
   margin-inline: auto;
+}
+
+.faq-nav-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+
+  @include sp {
+    gap: 8px;
+  }
+}
+
+.faq-nav-link {
+  display: block;
+  padding: 10px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background-color .2s, border-color .2s;
+
+  @media (hover: hover) {
+    &:hover {
+      border-color: var(--color-main);
+      background-color: var(--color-main);
+    }
+  }
+
+  @include sp {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+// カテゴリのまとまり
+.faq-category {
+  max-width: 880px;
+  margin: 80px auto 0;
+
+  @include sp {
+    margin-top: 56px;
+  }
+}
+
+// カテゴリの見出し（英字ラベル＋日本語）
+.faq-category-title {
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  @include sp {
+    margin-bottom: 16px;
+    font-size: 20px;
+  }
+}
+
+.faq-category-en {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: .14em;
+  color: var(--color-main-text);
+
+  // 見出しの線（黄色）
+  &::before {
+    content: "";
+    width: 28px;
+    height: 4px;
+    border-radius: 2px;
+    background-color: var(--color-main);
+  }
+}
+
+.faq-list {
   border-top: 1px solid var(--color-border);
 }
 
@@ -73,6 +155,12 @@
 
   p {
     padding-top: 4px;
+  }
+
+  // 回答の中のリンク
+  a {
+    color: var(--color-main-text);
+    text-decoration: underline;
   }
 
   @include sp {

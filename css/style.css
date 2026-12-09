@@ -2597,9 +2597,98 @@ img.img-ph {
   }
 }
 
-.faq-list {
+.faq-nav {
   max-width: 880px;
   margin-inline: auto;
+}
+
+.faq-nav-list {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -ms-flex-wrap: wrap;
+      flex-wrap: wrap;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+  gap: 12px;
+}
+@media screen and (max-width: 767px) {
+  .faq-nav-list {
+    gap: 8px;
+  }
+}
+
+.faq-nav-link {
+  display: block;
+  padding: 10px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 700;
+  -webkit-transition: background-color 0.2s, border-color 0.2s;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+@media (hover: hover) {
+  .faq-nav-link:hover {
+    border-color: var(--color-main);
+    background-color: var(--color-main);
+  }
+}
+@media screen and (max-width: 767px) {
+  .faq-nav-link {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
+
+.faq-category {
+  max-width: 880px;
+  margin: 80px auto 0;
+}
+@media screen and (max-width: 767px) {
+  .faq-category {
+    margin-top: 56px;
+  }
+}
+
+.faq-category-title {
+  margin-bottom: 24px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+@media screen and (max-width: 767px) {
+  .faq-category-title {
+    margin-bottom: 16px;
+    font-size: 20px;
+  }
+}
+
+.faq-category-en {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+  font-family: var(--font-en);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--color-main-text);
+}
+.faq-category-en::before {
+  content: "";
+  width: 28px;
+  height: 4px;
+  border-radius: 2px;
+  background-color: var(--color-main);
+}
+
+.faq-list {
   border-top: 1px solid var(--color-border);
 }
 
@@ -2667,6 +2756,10 @@ img.img-ph {
 }
 .faq-a p {
   padding-top: 4px;
+}
+.faq-a a {
+  color: var(--color-main-text);
+  text-decoration: underline;
 }
 @media screen and (max-width: 767px) {
   .faq-a {
