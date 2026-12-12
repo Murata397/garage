@@ -6,7 +6,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <!-- 検索エンジンのデータベース登録を回避 -->
     <meta name="robots" content="noindex">
-    <title>ゴッツモータース ～みんなに寄り添う整備工場～</title>
     <meta name="description" content="ゴッツモータースは、車検・点検・整備の料金が事前に分かる地域密着の整備工場です。Webからのご予約は24時間受け付けています。">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,7 +31,7 @@
         <!-- nav（PC：横並び／タブレット・スマホ：開閉メニュー） -->
         <nav class="gnav" id="global-nav" aria-label="メインメニュー">
           <ul class="gnav-list">
-            <li><a class="gnav-link" href="<?php echo (home_url('/')); ?>" aria-current="page"><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
+            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/faq/')); ?>" <?php if (is_page('faq')) echo 'aria-current="page"'; ?>><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
             <li><a class="gnav-link" href="<?php echo (home_url()); ?>/about"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
             <li><a class="gnav-link" href="<?php echo (home_url()); ?>/price"><span class="gnav-en">PRICE</span><span class="gnav-ja">料金表</span></a></li>
             <li><a class="gnav-link" href="<?php echo (home_url()); ?>/inspection"><span class="gnav-en">INSPECTION</span><span class="gnav-ja">車検・点検</span></a></li>

@@ -1,6 +1,6 @@
 <!--  footer  -->
     <footer class="l-footer">
-      <a class="l-footer-pagetop" href="<?php echo (home_url()); ?>#top" aria-label="ページの先頭へ戻る"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
+      <a class="l-footer-pagetop" href="#top" aria-label="ページの先頭へ戻る"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></a>
       <div class="l-container l-footer-inner">
         <div class="l-footer-info">
           <p class="l-footer-logo">
