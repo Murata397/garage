@@ -10,25 +10,25 @@
         </div>
         <nav class="l-footer-nav" aria-label="フッターメニュー">
           <ul class="l-footer-nav-list">
-            <li><a href="<?php echo (home_url('/')); ?>">ホーム</a></li>
-            <li><a href="<?php echo (home_url()); ?>/about">工場・スタッフ紹介</a></li>
-            <li><a href="<?php echo (home_url()); ?>/price">料金表</a></li>
-            <li><a href="<?php echo (home_url()); ?>/inspection">車検・点検</a></li>
-            <li><a href="<?php echo (home_url()); ?>/news">お知らせ</a></li>
-            <li><a href="<?php echo (home_url()); ?>/faq">よくある質問</a></li>
-            <li><a href="<?php echo (home_url()); ?>/contact">お問い合わせ・ご予約</a></li>
+            <li><a href="<?php echo esc_url(home_url('/')); ?>">ホーム</a></li>
+            <li><a href="<?php echo esc_url(home_url('/about/')); ?>">工場・スタッフ紹介</a></li>
+            <li><a href="<?php echo esc_url(home_url('/price/')); ?>">料金表</a></li>
+            <li><a href="<?php echo esc_url(home_url('/inspection/')); ?>">車検・点検</a></li>
+            <li><a href="<?php echo esc_url(home_url('/news/')); ?>">お知らせ</a></li>
+            <li><a href="<?php echo esc_url(home_url('/faq/')); ?>">よくある質問</a></li>
+            <li><a href="<?php echo esc_url(home_url('/contact/')); ?>">お問い合わせ・ご予約</a></li>
           </ul>
         </nav>
       </div>
       <p class="l-footer-note">※本サイトはポートフォリオ用の自主制作サイトです。工場は架空です。</p>
       <p class="l-footer-copy en"><small>&copy; 2026 GOTTSU MOTORS</small></p>
     </footer>
-    <?php wp_footer(); ?>
 
     <!--  スマホ下の固定メニュー  -->
     <div class="sp-fixnav">
       <a class="sp-fixnav-tel" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>電話する</a>
-      <a class="sp-fixnav-reserve" href="<?php echo (home_url()); ?>/contact">Webで予約する</a>
+      <a class="sp-fixnav-reserve" href="<?php echo esc_url(home_url('/contact/')); ?>">Webで予約する</a>
     </div>
+    <?php wp_footer(); ?>
   </body>
 </html>

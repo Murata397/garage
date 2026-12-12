@@ -16,11 +16,12 @@
     <?php wp_head(); ?>
   </head>
 
-  <body>
+  <body <?php body_class(); ?>>
+    <?php wp_body_open(); ?>
     <!--  header  -->
     <header class="l-header">
       <div class="l-header-inner">
-        <a class="logo" href="<?php echo home_url(); ?>">
+        <a class="logo" href="<?php echo esc_url(home_url('/')); ?>">
           <span class="logo-icon" aria-hidden="true"><i class="fa-solid fa-wrench"></i></span>
           <span class="logo-text">
             <span class="logo-sub">みんなに寄り添う整備工場</span>
@@ -31,18 +32,20 @@
         <!-- nav（PC：横並び／タブレット・スマホ：開閉メニュー） -->
         <nav class="gnav" id="global-nav" aria-label="メインメニュー">
           <ul class="gnav-list">
-            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/faq/')); ?>" <?php if (is_page('faq')) echo 'aria-current="page"'; ?>><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
-            <li><a class="gnav-link" href="<?php echo (home_url()); ?>/about"><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
-            <li><a class="gnav-link" href="<?php echo (home_url()); ?>/price"><span class="gnav-en">PRICE</span><span class="gnav-ja">料金表</span></a></li>
-            <li><a class="gnav-link" href="<?php echo (home_url()); ?>/inspection"><span class="gnav-en">INSPECTION</span><span class="gnav-ja">車検・点検</span></a></li>
-            <li><a class="gnav-link" href="<?php echo (home_url()); ?>/news"><span class="gnav-en">NEWS</span><span class="gnav-ja">お知らせ</span></a></li>
-            <li><a class="gnav-link" href="<?php echo (home_url()); ?>/faq"><span class="gnav-en">FAQ</span><span class="gnav-ja">よくある質問</span></a></li>
-            <li class="gnav-item-contact"><a class="gnav-link" href="<?php echo (home_url()); ?>/contact"><span class="gnav-en">CONTACT</span><span class="gnav-ja">お問い合わせ・ご予約</span></a></li>
+            <!-- 表示中のページのリンクにだけ aria-current="page" を付ける -->
+            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/')); ?>" <?php if (is_front_page()) echo 'aria-current="page"'; ?>><span class="gnav-en">HOME</span><span class="gnav-ja">ホーム</span></a></li>
+            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/about/')); ?>" <?php if (is_page('about')) echo 'aria-current="page"'; ?>><span class="gnav-en">ABOUT</span><span class="gnav-ja">工場・スタッフ紹介</span></a></li>
+            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/price/')); ?>" <?php if (is_page('price')) echo 'aria-current="page"'; ?>><span class="gnav-en">PRICE</span><span class="gnav-ja">料金表</span></a></li>
+            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/inspection/')); ?>" <?php if (is_page('inspection')) echo 'aria-current="page"'; ?>><span class="gnav-en">INSPECTION</span><span class="gnav-ja">車検・点検</span></a></li>
+            <!-- お知らせは、一覧（is_home）と記事の詳細（is_single）のどちらでも現在地にする -->
+            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/news/')); ?>" <?php if (is_page('news') || is_home() || is_single()) echo 'aria-current="page"'; ?>><span class="gnav-en">NEWS</span><span class="gnav-ja">お知らせ</span></a></li>
+            <li><a class="gnav-link" href="<?php echo esc_url(home_url('/faq/')); ?>" <?php if (is_page('faq')) echo 'aria-current="page"'; ?>><span class="gnav-en">FAQ</span><span class="gnav-ja">よくある質問</span></a></li>
+            <li class="gnav-item-contact"><a class="gnav-link" href="<?php echo esc_url(home_url('/contact/')); ?>" <?php if (is_page('contact')) echo 'aria-current="page"'; ?>><span class="gnav-en">CONTACT</span><span class="gnav-ja">お問い合わせ・ご予約</span></a></li>
           </ul>
 
           <!-- メニューを開いたときだけ表示 -->
           <div class="gnav-actions">
-            <a class="btn btn-yellow" href="<?php echo (home_url()); ?>/contact">Webで予約する<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-yellow" href="<?php echo esc_url(home_url('/contact/')); ?>">Webで予約する<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
             <a class="btn btn-dark" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i><span class="en">000-0000-0000</span></a>
             <p class="gnav-hours">営業時間 9:00〜18:00／定休日 日曜・祝日</p>
           </div>
@@ -55,7 +58,7 @@
         <!-- 電話・予約（PCのみ） -->
         <div class="header-contact">
           <a class="header-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
-          <a class="btn btn-yellow header-btn" href="<?php echo (home_url()); ?>/contact">ご予約・お問い合わせ</a>
+          <a class="btn btn-yellow header-btn" href="<?php echo esc_url(home_url('/contact/')); ?>">ご予約・お問い合わせ</a>
         </div>
 
         <!-- ハンバーガーメニュー（タブレット・スマホ） -->
