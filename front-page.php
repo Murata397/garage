@@ -1,0 +1,235 @@
+<?php get_header(); ?>
+
+    <!--  main  -->
+    <main>
+      <!--  hero  -->
+      <section class="hero" aria-label="メインビジュアル">
+        <div class="hero-slides">
+          <div class="hero-slide is-active"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/sample.png' ); ?>" alt="メイン画像1：整備中の写真"></div></div>
+          <div class="hero-slide"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/sample.png' ); ?>" alt="メイン画像2：整備中の写真"></div></div>
+          <div class="hero-slide"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/sample.png' ); ?>" alt="メイン画像3：整備中の写真"></div></div>
+        </div>
+        <div class="hero-body l-container">
+          <p class="hero-en en">GOTTSU MOTORS</p>
+          <h1 class="hero-title">みんなに寄り添う<br>整備工場</h1>
+          <p class="hero-lead">車検・点検・整備は、料金が分かる地元の工場へ。<br class="u-pc-only">初めての方にも、作業内容をわかりやすくご説明します。</p>
+          <div class="hero-btns">
+            <a class="btn btn-yellow btn-lg hero-btn-reserve" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Webで予約する<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="btn btn-white btn-lg" href="<?php echo esc_url( home_url( '/price/' ) ); ?>">料金表を見る</a>
+          </div>
+          <div class="hero-controls">
+            <div class="hero-dots">
+              <button class="hero-dot is-active" type="button" aria-label="1枚目の画像を表示" aria-current="true"></button>
+              <button class="hero-dot" type="button" aria-label="2枚目の画像を表示"></button>
+              <button class="hero-dot" type="button" aria-label="3枚目の画像を表示"></button>
+            </div>
+            <!-- 自動の切り替えを止める・再開する（アイコンと aria-label はJSで切り替え） -->
+            <button class="hero-pause" type="button" aria-label="スライドを一時停止">
+              <i class="fa-solid fa-pause" aria-hidden="true"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!--  営業情報  -->
+      <div class="info">
+        <dl class="info-inner">
+          <div class="info-item">
+            <dt class="info-label">営業時間</dt>
+            <dd class="info-value en">9:00 – 18:00</dd>
+          </div>
+          <div class="info-item">
+            <dt class="info-label">定休日</dt>
+            <dd class="info-value">日曜・祝日</dd>
+          </div>
+          <div class="info-item info-item-tel">
+            <dt class="info-label">お電話でのご予約</dt>
+            <dd class="info-value en"><a href="tel:000-0000-0000">000-0000-0000</a></dd>
+          </div>
+        </dl>
+      </div>
+
+      <!--  整備で心がけていること  -->
+      <section class="l-section">
+        <div class="l-container">
+          <div class="section-title">
+            <p class="section-title-en">OUR POLICY</p>
+            <h2 class="section-title-ja">整備で心がけていること</h2>
+          </div>
+          <div class="policy-list">
+            <article class="policy-card">
+              <div class="img-ph policy-img">写真：点検中の手元</div>
+              <div class="policy-body">
+                <p class="policy-num en">01</p>
+                <h3 class="policy-title">[こだわり1の見出し]</h3>
+                <p class="policy-text">[こだわり1の説明文]</p>
+              </div>
+            </article>
+            <article class="policy-card">
+              <div class="img-ph policy-img">写真：お客様への説明</div>
+              <div class="policy-body">
+                <p class="policy-num en">02</p>
+                <h3 class="policy-title">[こだわり2の見出し]</h3>
+                <p class="policy-text">[こだわり2の説明文]</p>
+              </div>
+            </article>
+            <article class="policy-card">
+              <div class="img-ph policy-img">写真：清潔なピット</div>
+              <div class="policy-body">
+                <p class="policy-num en">03</p>
+                <h3 class="policy-title">[こだわり3の見出し]</h3>
+                <p class="policy-text">[こだわり3の説明文]</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!--  料金と点検の内容  -->
+      <section class="l-section l-section-gray">
+        <div class="l-container">
+          <div class="section-title">
+            <p class="section-title-en">SERVICE</p>
+            <h2 class="section-title-ja">料金と点検の内容</h2>
+          </div>
+          <div class="service-list">
+            <a class="service-card" href="<?php echo esc_url( home_url( '/price/' ) ); ?>">
+              <div class="img-ph service-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/estimate.png' ); ?>" alt="料金の説明シーン"></div>
+              <div class="service-body">
+                <div>
+                  <p class="service-en en">PRICE</p>
+                  <h3 class="service-title">料金表</h3>
+                  <p class="service-text">車検・点検・オイル交換の料金を車種ごとに掲載</p>
+                </div>
+                <span class="arrow-circle" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+            <a class="service-card" href="<?php echo esc_url( home_url( '/inspection/' ) ); ?>">
+              <div class="img-ph service-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/pit.png' ); ?>" alt="車検・点検の流れ"></div>
+              <div class="service-body">
+                <div>
+                  <p class="service-en en">INSPECTION</p>
+                  <h3 class="service-title">車検・点検の流れ</h3>
+                  <p class="service-text">お見積りから完了まで、何をするのかを写真で紹介</p>
+                </div>
+                <span class="arrow-circle" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!--  お知らせ・お客様の声  -->
+      <div class="l-section">
+        <div class="l-container topics">
+          <section class="news">
+            <div class="section-title">
+              <p class="section-title-en">NEWS</p>
+              <h2 class="section-title-ja">お知らせ</h2>
+            </div>
+            <ul class="news-list">
+              <li>
+                <a class="news-item" href="<?php echo esc_url( home_url( '/news-detail/' ) ); ?>">
+                  <time class="news-date en" datetime="2026-00-00">2026.00.00</time>
+                  <span class="news-cat">[カテゴリ]</span>
+                  <span class="news-title">[お知らせのタイトル]</span>
+                </a>
+              </li>
+              <li>
+                <a class="news-item" href="<?php echo esc_url( home_url( '/news-detail/' ) ); ?>">
+                  <time class="news-date en" datetime="2026-00-00">2026.00.00</time>
+                  <span class="news-cat">[カテゴリ]</span>
+                  <span class="news-title">[お知らせのタイトル]</span>
+                </a>
+              </li>
+              <li>
+                <a class="news-item" href="<?php echo esc_url( home_url( '/news-detail/' ) ); ?>">
+                  <time class="news-date en" datetime="2026-00-00">2026.00.00</time>
+                  <span class="news-cat">[カテゴリ]</span>
+                  <span class="news-title">[お知らせのタイトル]</span>
+                </a>
+              </li>
+            </ul>
+            <p class="news-more"><a class="link-arrow" href="<?php echo esc_url( home_url( '/news/' ) ); ?>">一覧を見る<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+          </section>
+
+          <section class="voice">
+            <div class="section-title">
+              <p class="section-title-en">VOICE</p>
+              <h2 class="section-title-ja">お客様の声</h2>
+            </div>
+            <ul class="voice-list">
+              <li class="voice-card">
+                <i class="fa-solid fa-quote-left voice-icon" aria-hidden="true"></i>
+                <p class="voice-text">[お客様の声]</p>
+                <p class="voice-meta">[車種]／[年代]</p>
+              </li>
+              <li class="voice-card">
+                <i class="fa-solid fa-quote-left voice-icon" aria-hidden="true"></i>
+                <p class="voice-text">[お客様の声]</p>
+                <p class="voice-meta">[車種]／[年代]</p>
+              </li>
+            </ul>
+          </section>
+        </div>
+      </div>
+
+      <!--  代表あいさつ  -->
+      <section class="l-section l-section-gray">
+        <div class="l-container message">
+          <div class="img-ph message-img">写真：代表</div>
+          <div class="message-body">
+            <div class="section-title">
+              <p class="section-title-en">MESSAGE</p>
+              <h2 class="section-title-ja">代表あいさつ</h2>
+            </div>
+            <p class="message-lead">[あいさつの見出し]</p>
+            <p class="message-text">[あいさつ文：整備で心がけていること、得意な整備などを短く]</p>
+            <p class="message-name">[代表者名]</p>
+            <p class="message-license">[保有資格]</p>
+            <p class="message-btn"><a class="btn btn-outline" href="<?php echo esc_url( home_url( '/about/' ) ); ?>">スタッフ紹介を見る<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
+          </div>
+        </div>
+      </section>
+
+      <!--  アクセス  -->
+      <section class="l-section" id="access">
+        <div class="l-container">
+          <div class="section-title">
+            <p class="section-title-en">ACCESS</p>
+            <h2 class="section-title-ja">アクセス</h2>
+          </div>
+          <div class="access">
+            <!-- Googleマップの埋め込み -->
+            <div class="img-ph access-map">Googleマップ</div>
+            <dl class="access-list">
+              <dt>住所</dt>
+              <dd>〒000-0000 〇〇県〇〇市〇〇</dd>
+              <dt>電話番号</dt>
+              <dd class="access-tel en"><a href="tel:000-0000-0000">000-0000-0000</a></dd>
+              <dt>営業時間</dt>
+              <dd>9:00〜18:00</dd>
+              <dt>定休日</dt>
+              <dd>日曜・祝日</dd>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!--  ご予約（帯）  -->
+      <section class="cta">
+        <div class="l-container cta-inner">
+          <div>
+            <p class="cta-en en">RESERVATION</p>
+            <h2 class="cta-title">車検・点検のご予約はこちら</h2>
+            <p class="cta-text">Webからは24時間受付。折り返しご連絡して予約が確定します。</p>
+          </div>
+          <div class="cta-btns">
+            <a class="btn btn-dark btn-lg" href="<?php echo esc_url( home_url( '/contact/' ) ); ?>">Webで予約・お問い合わせ<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="cta-tel en" href="tel:000-0000-0000"><i class="fa-solid fa-phone" aria-hidden="true"></i>000-0000-0000</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+<?php get_footer(); ?>
