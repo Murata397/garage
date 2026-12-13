@@ -9,10 +9,6 @@
     <meta name="description" content="ゴッツモータースは、車検・点検・整備の料金が事前に分かる地域密着の整備工場です。Webからのご予約は24時間受け付けています。">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="<?php echo get_template_directory_uri(); ?>/css/style.css">
-    <script src="<?php echo get_template_directory_uri(); ?>/js/main.js" defer></script>
     <?php wp_head(); ?>
   </head>
 
