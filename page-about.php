@@ -19,21 +19,21 @@
           </div>
           <div class="factory-list">
             <div class="factory-item">
-              <div class="img-ph factory-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/policy-03.png'); ?>" alt="ピット（整備工場）"></div>
+              <div class="img-ph factory-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/factory-01.jpg'); ?>" alt="ピット（整備工場）"></div>
               <div class="factory-body">
                 <h3 class="factory-title">ピット（整備工場）</h3>
                 <p class="factory-text">ゴッツモータースのピットは、最新の設備を備えた整備工場です。お客様の大切なお車を丁寧に整備し、安全で快適なドライブをサポートします。</p>
               </div>
             </div>
             <div class="factory-item">
-              <div class="img-ph factory-img">写真：検査場</div>
+              <div class="img-ph factory-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/factory-02.jpg'); ?>" alt="検査場"></div>
               <div class="factory-body">
                 <h3 class="factory-title">検査場</h3>
                 <p class="factory-text">ゴッツモータースの検査場は、最新の検査設備を備えた専門の場所です。お客様のお車を丁寧に検査し、安全で快適なドライブをサポートします。</p>
               </div>
             </div>
             <div class="factory-item">
-              <div class="img-ph factory-img">写真：設備・待合スペース</div>
+              <div class="img-ph factory-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/factory-03.jpg'); ?>" alt="設備・待合スペース"></div>
               <div class="factory-body">
                 <h3 class="factory-title">設備・待合スペース</h3>
                 <p class="factory-text">ゴッツモータースの待合室は、快適で清潔な空間です。お客様が整備中にリラックスしてお待ちいただけるよう、快適な環境を提供しています。</p>
@@ -53,7 +53,7 @@
           <!-- スタッフの人数分 .staff-item をコピーする -->
           <div class="staff-list">
             <article class="staff-item">
-              <div class="img-ph staff-img">写真：伍津 太郎</div>
+              <div class="img-ph staff-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/message.jpg'); ?>" alt="伍津 太郎"></div>
               <div class="staff-body">
                 <h3 class="staff-name">伍津 太郎</h3>
                 <p class="staff-role">工場長／二級自動車整備士／自動車検査員</p>

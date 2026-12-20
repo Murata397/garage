@@ -5,9 +5,9 @@
       <!--  hero  -->
       <section class="hero" aria-label="メインビジュアル">
         <div class="hero-slides">
-          <div class="hero-slide is-active"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/policy-03.png' ); ?>" alt="メイン画像1：清潔なピットの写真"></div></div>
-          <div class="hero-slide"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/policy-02.png' ); ?>" alt="メイン画像2：お客様への説明"></div></div>
-          <div class="hero-slide"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/policy-01.png' ); ?>" alt="メイン画像3：清潔なピットの写真"></div></div>
+          <div class="hero-slide is-active"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/factory-01.jpg' ); ?>" alt="メイン画像1：清潔なピットの写真"></div></div>
+          <div class="hero-slide"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/policy-02.jpg' ); ?>" alt="メイン画像2：お客様への説明"></div></div>
+          <div class="hero-slide"><div class="img-ph hero-ph"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/factory-03.jpg' ); ?>" alt="メイン画像3：清潔な待合室の写真"></div></div>
         </div>
         <div class="hero-body l-container">
           <p class="hero-en en">GOTTSU MOTORS</p>
@@ -58,7 +58,7 @@
           </div>
           <div class="policy-list">
             <article class="policy-card">
-              <div class="img-ph policy-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/policy-02.png' ); ?>" alt="作業説明の写真"></div>
+              <div class="img-ph policy-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/policy-02.jpg' ); ?>" alt="作業説明の写真"></div>
               <div class="policy-body">
                 <p class="policy-num en">01</p>
                 <h3 class="policy-title">丁寧な作業説明</h3>
@@ -66,7 +66,7 @@
               </div>
             </article>
             <article class="policy-card">
-              <div class="img-ph policy-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/service-02.png' ); ?>" alt="お客様への説明"></div>
+              <div class="img-ph policy-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/service-02.jpg' ); ?>" alt="お客様への説明"></div>
               <div class="policy-body">
                 <p class="policy-num en">02</p>
                 <h3 class="policy-title">丁寧な料金説明</h3>
@@ -74,7 +74,7 @@
               </div>
             </article>
             <article class="policy-card">
-              <div class="img-ph policy-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/policy-03.png' ); ?>" alt="清潔なピット"></div>
+              <div class="img-ph policy-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/factory-01.jpg' ); ?>" alt="清潔なピット"></div>
               <div class="policy-body">
                 <p class="policy-num en">03</p>
                 <h3 class="policy-title">清潔なピット</h3>
@@ -94,7 +94,7 @@
           </div>
           <div class="service-list">
             <a class="service-card" href="<?php echo esc_url( home_url( '/price/' ) ); ?>">
-              <div class="img-ph service-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/estimate.png' ); ?>" alt="料金の説明シーン"></div>
+              <div class="img-ph service-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/estimate.jpg' ); ?>" alt="料金の説明シーン"></div>
               <div class="service-body">
                 <div>
                   <p class="service-en en">PRICE</p>
@@ -105,7 +105,7 @@
               </div>
             </a>
             <a class="service-card" href="<?php echo esc_url( home_url( '/inspection/' ) ); ?>">
-              <div class="img-ph service-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/pit.png' ); ?>" alt="車検・点検の流れ"></div>
+              <div class="img-ph service-img"><img src="<?php echo esc_url( get_template_directory_uri() . '/img/pit.jpg' ); ?>" alt="車検・点検の流れ"></div>
               <div class="service-body">
                 <div>
                   <p class="service-en en">INSPECTION</p>
@@ -177,16 +177,16 @@
       <!--  代表あいさつ  -->
       <section class="l-section l-section-gray">
         <div class="l-container message">
-          <div class="img-ph message-img">写真：代表</div>
+          <div class="img-ph message-img"><img src="<?php echo get_template_directory_uri(); ?>/img/message.jpg" alt="代表画像"></div>
           <div class="message-body">
             <div class="section-title">
               <p class="section-title-en">MESSAGE</p>
-              <h2 class="section-title-ja">代表あいさつ</h2>
+              <h2 class="section-title-ja">工場長あいさつ</h2>
             </div>
-            <p class="message-lead">[あいさつの見出し]</p>
-            <p class="message-text">[あいさつ文：整備で心がけていること、得意な整備などを短く]</p>
-            <p class="message-name">[代表者名]</p>
-            <p class="message-license">[保有資格]</p>
+            <p class="message-lead">いつもゴッツモータースを選んでいただきありがとうございます！</p>
+            <p class="message-text">お客様のお車を自分の車よりも大切に丁寧に整備することを心が得ています。</p>
+            <p class="message-name">[工場長名]：伍津 太郎</p>
+            <p class="message-license">[保有資格]：二級自動車整備士／自動車検査員</p>
             <p class="message-btn"><a class="btn btn-outline" href="<?php echo esc_url( home_url( '/about/' ) ); ?>">スタッフ紹介を見る<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
           </div>
         </div>
