@@ -201,10 +201,10 @@
           </div>
           <div class="access">
             <!-- Googleマップの埋め込み -->
-            <div class="img-ph access-map">Googleマップ</div>
+            <div class="img-ph access-map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13833.631630878292!2d141.47345537196546!3d43.05110141834909!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f0b2c8d8ae2d0a5%3A0xed8bdb4d6a0e683c!2z44CSMDA0LTAwMDQ!5e1!3m2!1sja!2sjp!4v1797773007008!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
             <dl class="access-list">
               <dt>住所</dt>
-              <dd>〒000-0000 〇〇県〇〇市〇〇</dd>
+              <dd>〒004-0004 北海道札幌市厚別区厚別東4条</dd>
               <dt>電話番号</dt>
               <dd class="access-tel en"><a href="tel:000-0000-0000">000-0000-0000</a></dd>
               <dt>営業時間</dt>
