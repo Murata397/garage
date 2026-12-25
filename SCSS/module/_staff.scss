@@ -32,6 +32,9 @@
   width: 220px;
   height: 220px;
   border-radius: 50%;
+  // 中の写真を丸い枠で切り抜く（.img-ph の余白もなくして、写真を枠いっぱいにする）
+  overflow: hidden;
+  padding: 0;
 
   @include tab {
     width: 180px;
