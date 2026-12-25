@@ -20,7 +20,7 @@
           <!-- 順番に意味があるので <ol>（番号付きリスト）にする -->
           <ol class="flow-list">
             <li class="flow-item">
-              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/service-02.jpg'); ?>" alt="お見積り"></div>
+              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/flow-01.jpg'); ?>" alt="お見積り"></div>
               <div class="flow-body">
                 <p class="flow-step en">STEP 1</p>
                 <h3 class="flow-title">お見積り</h3>
@@ -28,7 +28,7 @@
               </div>
             </li>
             <li class="flow-item">
-              <div class="img-ph flow-img">写真：受入点検</div>
+              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/flow-02.jpg'); ?>" alt="受入点検"></div>
               <div class="flow-body">
                 <p class="flow-step en">STEP 2</p>
                 <h3 class="flow-title">受入点検</h3>
@@ -36,7 +36,7 @@
               </div>
             </li>
             <li class="flow-item">
-              <div class="img-ph flow-img">写真：整備</div>
+              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/flow-03.jpg'); ?>" alt="整備"></div>
               <div class="flow-body">
                 <p class="flow-step en">STEP 3</p>
                 <h3 class="flow-title">整備</h3>
@@ -44,7 +44,7 @@
               </div>
             </li>
             <li class="flow-item">
-              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/factory-02.jpg'); ?>" alt="完成検査"></div>
+              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/flow-04.jpg'); ?>" alt="完成検査"></div>
               <div class="flow-body">
                 <p class="flow-step en">STEP 4</p>
                 <h3 class="flow-title">完成検査</h3>
@@ -65,7 +65,7 @@
           </div>
           <ol class="flow-list">
             <li class="flow-item">
-              <div class="img-ph flow-img">写真：点検開始</div>
+              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/flow-05.jpg'); ?>" alt="点検開始"></div>
               <div class="flow-body">
                 <p class="flow-step en">STEP 1</p>
                 <h3 class="flow-title">点検開始</h3>
@@ -73,7 +73,7 @@
               </div>
             </li>
             <li class="flow-item">
-              <div class="img-ph flow-img">写真：調整・整備</div>
+              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/flow-06.jpg'); ?>" alt="調整・整備"></div>
               <div class="flow-body">
                 <p class="flow-step en">STEP 2</p>
                 <h3 class="flow-title">調整・整備</h3>
@@ -81,7 +81,7 @@
               </div>
             </li>
             <li class="flow-item">
-              <div class="img-ph flow-img">写真：点検終了</div>
+              <div class="img-ph flow-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/flow-07.jpg'); ?>" alt="点検終了"></div>
               <div class="flow-body">
                 <p class="flow-step en">STEP 3</p>
                 <h3 class="flow-title">点検終了</h3>

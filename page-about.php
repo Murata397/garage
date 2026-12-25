@@ -66,7 +66,7 @@
               </div>
             </article>
             <article class="staff-item">
-              <div class="img-ph staff-img">写真：後通 一郎</div>
+              <div class="img-ph staff-img"><img src="<?php echo esc_url(get_template_directory_uri() . '/img/staff-02.jpg'); ?>" alt="後通 一郎"></div>
               <div class="staff-body">
                 <h3 class="staff-name">後通 一郎</h3>
                 <p class="staff-role">二級自動車整備士</p>
