@@ -128,27 +128,31 @@
               <h2 class="section-title-ja">お知らせ</h2>
             </div>
             <ul class="news-list">
-              <li>
-                <a class="news-item" href="<?php echo esc_url( home_url( '/news-detail/' ) ); ?>">
-                  <time class="news-date en" datetime="2026-00-00">2026.00.00</time>
-                  <span class="news-cat">[カテゴリ]</span>
-                  <span class="news-title">[お知らせのタイトル]</span>
-                </a>
-              </li>
-              <li>
-                <a class="news-item" href="<?php echo esc_url( home_url( '/news-detail/' ) ); ?>">
-                  <time class="news-date en" datetime="2026-00-00">2026.00.00</time>
-                  <span class="news-cat">[カテゴリ]</span>
-                  <span class="news-title">[お知らせのタイトル]</span>
-                </a>
-              </li>
-              <li>
-                <a class="news-item" href="<?php echo esc_url( home_url( '/news-detail/' ) ); ?>">
-                  <time class="news-date en" datetime="2026-00-00">2026.00.00</time>
-                  <span class="news-cat">[カテゴリ]</span>
-                  <span class="news-title">[お知らせのタイトル]</span>
-                </a>
-              </li>
+              <?php
+                $args = array(
+                  'post_type' => 'post',
+                  'posts_per_page' => 3,
+                );
+                $news_query = new WP_Query($args);
+                if ($news_query->have_posts()) :
+                  while ($news_query->have_posts()) : $news_query->the_post();
+              ?>
+                    <li>
+                      <a class="news-item" href="<?php the_permalink(); ?>">
+                        <time class="news-date en" datetime="<?php the_time('Y-m-d'); ?>"><?php the_time('Y.m.d'); ?></time>
+                        <span class="news-cat"><?php $cat = get_the_category(); echo esc_html($cat[0]->name); ?></span>
+                        <span class="news-title"><?php the_title(); ?></span>
+                      </a>
+                    </li>
+              <?php
+                  endwhile;
+                  wp_reset_postdata();
+                else :
+              ?>
+                  <li>
+                    <p>お知らせはありません。</p>
+                  </li>
+              <?php endif; ?>
             </ul>
             <p class="news-more"><a class="link-arrow" href="<?php echo esc_url( home_url( '/news/' ) ); ?>">一覧を見る<i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a></p>
           </section>
