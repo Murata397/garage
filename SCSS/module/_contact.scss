@@ -141,7 +141,8 @@ textarea.form-input {
   gap: 12px;
 }
 
-.form-radio {
+.form-radio,
+.form-radios label {
   display: inline-flex;
   align-items: center;
   gap: 10px;

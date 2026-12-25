@@ -31,3 +31,6 @@ add_action('wp_enqueue_scripts' , function () {
   wp_enqueue_style('garage-style' , get_template_directory_uri() . '/css/style.css' , array('garage-fonts' , 'garage-fontawesome'));
   wp_enqueue_script('garage-main' , get_template_directory_uri() . '/js/main.js' , array() , null , array('strategy' => 'defer'));
 });
+
+//Contact Form 7 が <p> と <br> を自動で足さないようにする
+add_filter('wpcf7_autop_or_not', '__return_false');

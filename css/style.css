@@ -3027,7 +3027,8 @@ textarea.form-input {
   gap: 12px;
 }
 
-.form-radio {
+.form-radio,
+.form-radios label {
   display: -webkit-inline-box;
   display: -ms-inline-flexbox;
   display: inline-flex;
@@ -3042,12 +3043,14 @@ textarea.form-input {
   background-color: #fff;
   cursor: pointer;
 }
-.form-radio:has(:checked) {
+.form-radio:has(:checked),
+.form-radios label:has(:checked) {
   border-color: var(--color-text);
   background-color: var(--color-surface-2);
   font-weight: 700;
 }
-.form-radio input {
+.form-radio input,
+.form-radios label input {
   -ms-flex-negative: 0;
       flex-shrink: 0;
   width: 20px;
@@ -3057,7 +3060,8 @@ textarea.form-input {
   background-color: #fff;
   cursor: pointer;
 }
-.form-radio input:checked {
+.form-radio input:checked,
+.form-radios label input:checked {
   background-color: var(--color-text);
   -webkit-box-shadow: inset 0 0 0 4px #fff;
           box-shadow: inset 0 0 0 4px #fff;
