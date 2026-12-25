@@ -163,16 +163,29 @@
               <h2 class="section-title-ja">お客様の声</h2>
             </div>
             <ul class="voice-list">
-              <li class="voice-card">
-                <i class="fa-solid fa-quote-left voice-icon" aria-hidden="true"></i>
-                <p class="voice-text">[お客様の声]</p>
-                <p class="voice-meta">[車種]／[年代]</p>
-              </li>
-              <li class="voice-card">
-                <i class="fa-solid fa-quote-left voice-icon" aria-hidden="true"></i>
-                <p class="voice-text">[お客様の声]</p>
-                <p class="voice-meta">[車種]／[年代]</p>
-              </li>
+              <?php
+                $args = array(
+                  'post_type' => 'voice',
+                  'posts_per_page' => 2,
+                );
+                $voice_query = new WP_Query($args);
+                if ($voice_query->have_posts()) :
+                  while ($voice_query->have_posts()) : $voice_query->the_post();
+              ?>
+                    <li class="voice-card">
+                      <i class="fa-solid fa-quote-left voice-icon" aria-hidden="true"></i>
+                      <p class="voice-text"><?php echo wp_kses_post(get_field('voice_text')); ?></p>
+                      <p class="voice-meta"><?php echo esc_html(get_field('voice_car')); ?>／<?php echo esc_html(get_field('voice_age')); ?></p>
+                    </li>
+              <?php
+                  endwhile;
+                  wp_reset_postdata();
+                else :
+              ?>
+                  <li class="voice-card">
+                    <p>お客様の声はありません。</p>
+                  </li>
+              <?php endif; ?>
             </ul>
           </section>
         </div>
